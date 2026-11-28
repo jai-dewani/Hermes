@@ -4080,6 +4080,12 @@
       "link": "https://nodejs.org/en/blog/release/v24.22.1",
       "title": "Node.js 24.22.1 (LTS)"
     },
+    "/blog/release/v24.22.2?1793212814932": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1795894813,
+      "link": "https://nodejs.org/en/blog/release/v24.22.2",
+      "title": "Node.js 24.22.2 (LTS)"
+    },
     "/blog/release/v24.22.3?1794415511877": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794424888,
@@ -6486,12 +6492,6 @@
       "link": "https://www.meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Finding slow requests with Aspire and an AI agent"
     },
-    "2f16d7d4-32a3-4a55-9e21-93a1cbb15cf5": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1793297432,
-      "link": "https://www.meziantou.net/dotnet-11-runtime-async-the-runtime-takes-over-await.htm?utm_medium=social&utm_source=syndication",
-      "title": ".NET 11 runtime async: the runtime takes over await"
-    },
     "420637e0-ec92-487f-9503-9f959ddc9a3e": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1794261703,
@@ -7572,6 +7572,12 @@
       "link": "http://brooker.co.za/blog/2026/07/29/lorenz-and-little.html",
       "title": "Lorenz and Little: How Much Does Your Tail Cost?"
     },
+    "http://brooker.co.za/blog/2026/09/28/engineering-system-one": {
+      "blog_name": "Marc Brooker (AWS/Systems)",
+      "first_seen": 1795894813,
+      "link": "http://brooker.co.za/blog/2026/09/28/engineering-system-one.html",
+      "title": "Small Decisions: Engineering a Leading Model"
+    },
     "http://brooker.co.za/blog/2026/10/04/encoders": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1793820566,
@@ -8165,6 +8171,12 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/boring-languages/",
       "title": "A defense of boring languages"
+    },
+    "https://danluu.com/brain-off/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1795894813,
+      "link": "https://danluu.com/brain-off/",
+      "title": "There's no point at which turning your brain off will work"
     },
     "https://danluu.com/branch-prediction/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8825,12 +8837,6 @@
       "first_seen": 1793595434,
       "link": "https://danluu.com/zitron/",
       "title": "Ed Zitron's AI prediction track record"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61123": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1793297432,
-      "link": "https://devblogs.microsoft.com/dotnet/blazor-welcomes-syncfusion/",
-      "title": "Blazor Welcomes Open-Source Contributions from Syncfusion"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61166": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -10068,12 +10074,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
       "title": "Software engineering after code becomes cheap with Satya Nadella"
     },
-    "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793297432,
-      "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and",
-      "title": "Software engineering at Google & CS education with Titus Winters"
-    },
     "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1795032464,
@@ -10956,6 +10956,12 @@
       "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "title": "datasette-mcp 0.4"
     },
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1795894813,
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+    },
     "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1793684750,
@@ -11063,18 +11069,6 @@
       "first_seen": 1793335882,
       "link": "https://simonwillison.net/2026/Oct/29/api-credits/",
       "title": "API credits benefit for eligible ChatGPT subscriptions"
-    },
-    "https://simonwillison.net/2026/Oct/29/ben-hylak/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793297432,
-      "link": "https://simonwillison.net/2026/Oct/29/ben-hylak/",
-      "title": "Quoting Ben Hylak"
-    },
-    "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793297432,
-      "link": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
-      "title": "Building a multiplayer game world with autonomous Fable-class models"
     },
     "https://simonwillison.net/2026/Oct/30/nesformer/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
