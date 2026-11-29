@@ -4350,6 +4350,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.9.0",
       "title": "Node.js 26.9.0 (Current)"
     },
+    "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1795982646,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
+      "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
+    },
     "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794512383,
@@ -7830,12 +7836,6 @@
       "link": "https://andrewlock.net/understanding-the-fetch-metadata-http-headers-sec-fetch-site-and-friends/",
       "title": "Understanding the Fetch Metadata HTTP headers: Sec-Fetch-Site and friends"
     },
-    "https://azure.microsoft.com/en-us/blog/?p=54722": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1793382525,
-      "link": "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/",
-      "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance"
-    },
     "https://azure.microsoft.com/en-us/blog/?p=54784": {
       "blog_name": "Microsoft Azure Blog",
       "first_seen": 1793943431,
@@ -10044,12 +10044,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
       "title": "Scaling Slack and GitHub with Maude Lemaire"
     },
-    "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793382525,
-      "link": "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile",
-      "title": "Why has Shopify dropped React Native?"
-    },
     "https://newsletter.pragmaticengineer.com/p/software-correctness": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1794338777,
@@ -10085,12 +10079,6 @@
       "first_seen": 1794027957,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
       "title": "The Pragmatic Summit 2027"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793382525,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
-      "title": "The Pulse: Anthropic kills the coding interview"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-do-we-need-to-rethink-software": {
       "blog_name": "The Pragmatic Engineer",
