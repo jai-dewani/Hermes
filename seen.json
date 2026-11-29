@@ -4350,12 +4350,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.9.0",
       "title": "Node.js 26.9.0 (Current)"
     },
-    "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1793335882,
-      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
-      "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
-    },
     "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794512383,
@@ -7842,12 +7836,6 @@
       "link": "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/",
       "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance"
     },
-    "https://azure.microsoft.com/en-us/blog/?p=54760": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1793335882,
-      "link": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/",
-      "title": "Introducing the Microsoft Copilot harness in Foundry Agent Service"
-    },
     "https://azure.microsoft.com/en-us/blog/?p=54784": {
       "blog_name": "Microsoft Azure Blog",
       "first_seen": 1793943431,
@@ -10074,6 +10062,12 @@
       "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
       "title": "Software engineering after code becomes cheap with Satya Nadella"
     },
+    "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1795932709,
+      "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and",
+      "title": "Software engineering at Google & CS education with Titus Winters"
+    },
     "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1795032464,
@@ -10962,6 +10956,12 @@
       "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
     },
+    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1795932709,
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0"
+    },
     "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1793684750,
@@ -11063,12 +11063,6 @@
       "first_seen": 1794291934,
       "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
       "title": "Locating the source of a mysterious beep with Claude"
-    },
-    "https://simonwillison.net/2026/Oct/29/api-credits/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793335882,
-      "link": "https://simonwillison.net/2026/Oct/29/api-credits/",
-      "title": "API credits benefit for eligible ChatGPT subscriptions"
     },
     "https://simonwillison.net/2026/Oct/30/nesformer/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
