@@ -10080,6 +10080,12 @@
       "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
       "title": "The Pragmatic Summit 2027"
     },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796021545,
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
+      "title": "The Pulse: Anthropic kills the coding interview"
+    },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-do-we-need-to-rethink-software": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1795325984,
@@ -10950,6 +10956,24 @@
       "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
       "title": "datasette-charts-pie 0.1a0"
     },
+    "https://simonwillison.net/2026/Nov/28/datasette-charts/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796021545,
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "title": "datasette-charts 0.5a0"
+    },
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796021545,
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison"
+    },
+    "https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796021545,
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "title": "sqlite-utils 4.2.2"
+    },
     "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1793684750,
@@ -11051,12 +11075,6 @@
       "first_seen": 1794291934,
       "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
       "title": "Locating the source of a mysterious beep with Claude"
-    },
-    "https://simonwillison.net/2026/Oct/30/nesformer/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793421418,
-      "link": "https://simonwillison.net/2026/Oct/30/nesformer/",
-      "title": "dbreunig/nesformer"
     },
     "https://simonwillison.net/2026/Oct/31/datasette-llm/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
