@@ -4092,6 +4092,12 @@
       "link": "https://nodejs.org/en/blog/release/v24.22.3",
       "title": "Node.js 24.22.3 (LTS)"
     },
+    "/blog/release/v24.23.0?1796080114608": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796088142,
+      "link": "https://nodejs.org/en/blog/release/v24.23.0",
+      "title": "Node.js 24.23.0 (LTS)"
+    },
     "/blog/release/v24.3.0?1750806350672": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -4277,6 +4283,12 @@
       "first_seen": 1794424888,
       "link": "https://nodejs.org/en/blog/release/v26.13.1",
       "title": "Node.js 26.13.1 (LTS)"
+    },
+    "/blog/release/v26.14.0?1796080098588": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796088142,
+      "link": "https://nodejs.org/en/blog/release/v26.14.0",
+      "title": "Node.js 26.14.0 (LTS)"
     },
     "/blog/release/v26.2.0?1779282208511": {
       "blog_name": "Node.js Blog (Official)",
@@ -6545,6 +6557,12 @@
       "first_seen": 1793555036,
       "link": "https://www.meziantou.net/generate-and-review-the-public-api-of-a-dotnet-library.htm?utm_medium=social&utm_source=syndication",
       "title": "Generate and review the public API of a .NET library"
+    },
+    "bcfc6ee5-d20e-48a9-a8ea-7045c912f555": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796088142,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium=social&utm_source=syndication",
+      "title": "Image processing in .NET without native dependencies"
     },
     "bf2a0065-0afd-4963-ba0a-ecbd6b69879e": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -9708,6 +9726,12 @@
       "link": "https://khalidabuhakmeh.com/posts/aspnet-core-and-chunking-http-cookies/",
       "title": "ASP.NET Core and Chunking HTTP Cookies"
     },
+    "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796088142,
+      "link": "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/",
+      "title": "Bevel: A Static Site Generator for ASP.NET Core"
+    },
     "https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794027957,
@@ -10013,12 +10037,6 @@
       "first_seen": 1794027957,
       "link": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems-with-sam",
       "title": "Building resilient systems with Sam Newman"
-    },
-    "https://newsletter.pragmaticengineer.com/p/distributed-databases-with-peter": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793465879,
-      "link": "https://newsletter.pragmaticengineer.com/p/distributed-databases-with-peter",
-      "title": "Distributed databases with Peter Mattis"
     },
     "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in": {
       "blog_name": "The Pragmatic Engineer",
@@ -11009,6 +11027,12 @@
       "first_seen": 1793733231,
       "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
       "title": "Qwen 3.8 27B on my laptop can interpret model weights, too"
+    },
+    "https://simonwillison.net/2026/Nov/30/week-progress/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796088142,
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "title": "Week Progress"
     },
     "https://simonwillison.net/2026/Nov/4/datasette-apps/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
