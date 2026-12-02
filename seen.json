@@ -6552,12 +6552,6 @@
       "link": "https://www.meziantou.net/run-temporary-containers-in-dotnet-tests-with-meziantou-framework-temporaryconta.htm?utm_medium=social&utm_source=syndication",
       "title": "Run temporary containers in .NET tests with Meziantou.Framework.TemporaryContainers"
     },
-    "bbd64a77-f19c-430c-8a4e-1d29175687ff": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1793555036,
-      "link": "https://www.meziantou.net/generate-and-review-the-public-api-of-a-dotnet-library.htm?utm_medium=social&utm_source=syndication",
-      "title": "Generate and review the public API of a .NET library"
-    },
     "bcfc6ee5-d20e-48a9-a8ea-7045c912f555": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796088142,
@@ -6594,12 +6588,6 @@
       "link": "https://www.meziantou.net/finding-a-memory-leak-in-a-dotnet-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Finding a memory leak in a .NET dump with an AI agent"
     },
-    "dd769ed6-0683-4175-a37b-3e8f85515331": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1793555036,
-      "link": "https://www.meziantou.net/runtime-async-benchmarks-dotnet-10-vs-dotnet-11.htm?utm_medium=social&utm_source=syndication",
-      "title": "Runtime async benchmarks: .NET 10 vs .NET 11"
-    },
     "e45ef790-0db4-4f08-8291-13dc0f395402": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1795557715,
@@ -6611,6 +6599,12 @@
       "first_seen": 1793733231,
       "link": "https://www.meziantou.net/migrating-to-runtime-async.htm?utm_medium=social&utm_source=syndication",
       "title": "Migrating to runtime async"
+    },
+    "f7a2c034-1491-48cd-bd75-aba7179d4aa4": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796206848,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_medium=social&utm_source=syndication",
+      "title": "Reading, converting, and resizing images"
     },
     "http://brooker.co.za/blog/2012/01/10/drive-failure": {
       "blog_name": "Marc Brooker (AWS/Systems)",
@@ -7620,6 +7614,12 @@
       "link": "http://brooker.co.za/blog/2026/11/18/workload-mix.html",
       "title": "Traffic mix matters"
     },
+    "http://brooker.co.za/blog/2026/11/30/correctness": {
+      "blog_name": "Marc Brooker (AWS/Systems)",
+      "first_seen": 1796206848,
+      "link": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+      "title": "A Correctness Approach for Modern Systems Software"
+    },
     "http://use-the-index-luke.com/blog/2017-05/new-sql-standard-oracle-122-acidrain": {
       "blog_name": "Use The Index, Luke (DB Indexing)",
       "first_seen": 1794634049,
@@ -7763,12 +7763,6 @@
       "first_seen": 1794634049,
       "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-6-automatic-csrf-protection-based-on-fetch-metadata-http-headers/",
       "title": "Automatic CSRF protection based on Fetch Metadata headers: Exploring the .NET 11 preview - Part 6"
-    },
-    "https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/": {
-      "blog_name": "Andrew Lock (.NET)",
-      "first_seen": 1793555036,
-      "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/",
-      "title": "The pain of serializing unions and closed class hierarchies with System.Text.Json: Exploring the .NET 11 preview - Part 7"
     },
     "https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/": {
       "blog_name": "Andrew Lock (.NET)",
@@ -8195,12 +8189,6 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/broken-builds/",
       "title": "How often is the build broken?"
-    },
-    "https://danluu.com/bug-blind/": {
-      "blog_name": "Dan Luu (Hardware/Systems)",
-      "first_seen": 1793595434,
-      "link": "https://danluu.com/bug-blind/",
-      "title": "Bug blindness"
     },
     "https://danluu.com/bugalytics/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8838,12 +8826,6 @@
       "link": "https://danluu.com/yegge-predictions/",
       "title": "Steve Yegge's prediction record"
     },
-    "https://danluu.com/zitron/": {
-      "blog_name": "Dan Luu (Hardware/Systems)",
-      "first_seen": 1793595434,
-      "link": "https://danluu.com/zitron/",
-      "title": "Ed Zitron's AI prediction track record"
-    },
     "https://devblogs.microsoft.com/dotnet/?p=61166": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1793733231,
@@ -8903,6 +8885,12 @@
       "first_seen": 1795557715,
       "link": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
       "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61359": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796206848,
+      "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry"
     },
     "https://heydonworks.com/article/a-double-edged-sword/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
@@ -9714,18 +9702,6 @@
       "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
       "title": "Replacing the old battery on rechargeable bike lights"
     },
-    "https://khalidabuhakmeh.com/posts/alpinejs-polling-aspnet-core-apis-for-updates/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/alpinejs-polling-aspnet-core-apis-for-updates/",
-      "title": "Alpine.Js Polling ASP.NET Core APIs For Updates"
-    },
-    "https://khalidabuhakmeh.com/posts/aspnet-core-and-chunking-http-cookies/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/aspnet-core-and-chunking-http-cookies/",
-      "title": "ASP.NET Core and Chunking HTTP Cookies"
-    },
     "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796088142,
@@ -9737,12 +9713,6 @@
       "first_seen": 1794027957,
       "link": "https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/",
       "title": "Blazor WASM vs Server vs Hybrid: Which Render Mode Should You Use?"
-    },
-    "https://khalidabuhakmeh.com/posts/building-a-persistent-counter-with-alpinejs/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/building-a-persistent-counter-with-alpinejs/",
-      "title": "Building a Persistent Counter with Alpine.Js"
     },
     "https://khalidabuhakmeh.com/posts/collection-expression-arguments-csharp-15/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9804,35 +9774,17 @@
       "link": "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/",
       "title": "Directory.Build.props: Share Settings Across .NET Projects"
     },
-    "https://khalidabuhakmeh.com/posts/dynamic-htmx-islands-with-aspnet-core/": {
+    "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/dynamic-htmx-islands-with-aspnet-core/",
-      "title": "Dynamic Htmx Islands with ASP.NET Core"
-    },
-    "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/",
-      "title": "Generic C# Methods with Enum Constraints for .NET"
-    },
-    "https://khalidabuhakmeh.com/posts/great-dotnet-documentation-with-astro-starlight-and-markdownsnippets/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/great-dotnet-documentation-with-astro-starlight-and-markdownsnippets/",
-      "title": "Great .NET Docs with Astro, Starlight, and MarkdownSnippets"
+      "first_seen": 1796206848,
+      "link": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
+      "title": "EF Core Multiple Result Sets with Stored Procedures"
     },
     "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795763836,
       "link": "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/",
       "title": "How to Loop Through a List in C#: Every Way, Benchmarked"
-    },
-    "https://khalidabuhakmeh.com/posts/initialize-aspnet-core-taghelpers-with-shared-data/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/initialize-aspnet-core-taghelpers-with-shared-data/",
-      "title": "Initialize ASP.NET Core TagHelpers with Shared Data"
     },
     "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9846,47 +9798,17 @@
       "link": "https://khalidabuhakmeh.com/posts/rails-developers-map-to-dotnet/",
       "title": "Rails to ASP.NET Core: A Developer's Map"
     },
-    "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/",
-      "title": "Server-Sent Events in ASP.NET Core and .NET 10"
-    },
     "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1793733231,
       "link": "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/",
       "title": "GitHub Actions Cron: Skip Builds When No Posts Are Due"
     },
-    "https://khalidabuhakmeh.com/posts/strongly-typed-markdown-for-aspnet-core-content-apps/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/strongly-typed-markdown-for-aspnet-core-content-apps/",
-      "title": "Strongly-Typed Markdown for ASP.NET Core Content Apps"
-    },
     "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794548226,
       "link": "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/",
       "title": "Swap System.Text.Json for REDox in a Minimal API"
-    },
-    "https://khalidabuhakmeh.com/posts/the-curious-case-of-dotnet-concurrentdictionary-and-closures/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/the-curious-case-of-dotnet-concurrentdictionary-and-closures/",
-      "title": "ConcurrentDictionary GetOrAdd and Closures in .NET"
-    },
-    "https://khalidabuhakmeh.com/posts/vogen-and-value-objects-with-csharp-and-dotnet/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/vogen-and-value-objects-with-csharp-and-dotnet/",
-      "title": "Vogen and Value Objects with C# and .NET"
-    },
-    "https://khalidabuhakmeh.com/posts/writing-a-string-numeric-comparer-with-dotnet-9/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793595434,
-      "link": "https://khalidabuhakmeh.com/posts/writing-a-string-numeric-comparer-with-dotnet-9/",
-      "title": "Writing a String Numeric Comparer with .NET 9"
     },
     "https://medium.com/p/05440da623ad": {
       "blog_name": "Angular Blog (Official)",
@@ -9905,12 +9827,6 @@
       "first_seen": 1794261703,
       "link": "https://blog.angular.dev/signal-value-transforms-routing-essentials-and-video-extension-with-veo-3846cae9283a?source=rss----447683c3d9a3---4",
       "title": "Signal Value Transforms, Routing Essentials, and Video Extension with Veo! \u26a1"
-    },
-    "https://medium.com/p/39ff8e0271a4": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1793595434,
-      "link": "https://blog.angular.dev/customizing-angular-aria-tabs-quickly-with-google-antigravity-cli-39ff8e0271a4?source=rss----447683c3d9a3---4",
-      "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI"
     },
     "https://medium.com/p/4f1ab881b7a9": {
       "blog_name": "Nathan Curtis (Design Systems)",
@@ -10056,6 +9972,12 @@
       "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
       "title": "Inference engineering for software engineers"
     },
+    "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796206848,
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "title": "Inside Ramp's AI Transformation"
+    },
     "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1793907546,
@@ -10109,12 +10031,6 @@
       "first_seen": 1795325984,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-do-we-need-to-rethink-software",
       "title": "The Pulse: Time to rethink software security because of AI?"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-firebases-global-outage": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793555036,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-firebases-global-outage",
-      "title": "The Pulse: Firebase\u2019s global outage & poor response"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture": {
       "blog_name": "The Pragmatic Engineer",
@@ -10638,17 +10554,41 @@
       "link": "https://shrutikapoor.substack.com/p/why-your-lcp-score-is-terrible-plus",
       "title": "Why Your LCP Score Is Terrible plus Is React Still Worth It?"
     },
-    "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
+    "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793595434,
-      "link": "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/",
-      "title": "If in doubt, delete the uv.lock file"
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live"
     },
-    "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/": {
+    "https://simonwillison.net/2026/Dec/1/datasette-2/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793555036,
-      "link": "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
-      "title": "Quoting Kyle Kingsbury"
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "title": "datasette 1.0a46"
+    },
+    "https://simonwillison.net/2026/Dec/1/datasette/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "title": "datasette 1.0a45"
+    },
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "title": "Quoting Josh Dunsterville"
+    },
+    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)"
+    },
+    "https://simonwillison.net/2026/Dec/1/ty/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "title": "ty 1.0"
     },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -10878,6 +10818,12 @@
       "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
       "title": "datasette-charts 0.1a0"
     },
+    "https://simonwillison.net/2026/Nov/23/datasette/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "title": "datasette 1.0a44"
+    },
     "https://simonwillison.net/2026/Nov/23/glm-54/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1795510511,
@@ -10889,6 +10835,12 @@
       "first_seen": 1795476754,
       "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
       "title": "Ladybird's first alpha release"
+    },
+    "https://simonwillison.net/2026/Nov/23/llm-glm/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796206848,
+      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "title": "llm-glm 0.1"
     },
     "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11099,18 +11051,6 @@
       "first_seen": 1794291934,
       "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
       "title": "Locating the source of a mysterious beep with Claude"
-    },
-    "https://simonwillison.net/2026/Oct/31/datasette-llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793508995,
-      "link": "https://simonwillison.net/2026/Oct/31/datasette-llm/",
-      "title": "datasette-llm 0.1a9"
-    },
-    "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793508995,
-      "link": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
-      "title": "How We Took Over ChatGPT Accounts"
     },
     "https://tkdodo.eu/blog/2021-in-review": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
@@ -11681,12 +11621,6 @@
       "first_seen": 1794634049,
       "link": "https://www.robinwieruch.de/ai-agentic-code-review/",
       "title": "Agentic Code Review: Pattern Matching for AI"
-    },
-    "https://www.robinwieruch.de/ai-output-someone-elses-input/": {
-      "blog_name": "Robin Wieruch (React/TS)",
-      "first_seen": 1793555036,
-      "link": "https://www.robinwieruch.de/ai-output-someone-elses-input/",
-      "title": "Your AI Output Is Someone Else's Input"
     },
     "https://www.robinwieruch.de/freelance-developer-rate/": {
       "blog_name": "Robin Wieruch (React/TS)",
