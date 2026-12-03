@@ -5670,6 +5670,12 @@
       "link": "https://nodejs.org/en/blog/vulnerability/december-2025-security-releases",
       "title": "Tuesday, January 13, 2026 Security Releases"
     },
+    "/blog/vulnerability/december-2026-security-releases?1796212800000": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796308881,
+      "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "title": "Wednesday, December 9, 2026 Security Releases"
+    },
     "/blog/vulnerability/february-2016-security-releases": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -6510,6 +6516,12 @@
       "link": "https://www.meziantou.net/speed-up-ci-builds-with-meziantou-deltabuild.htm?utm_medium=social&utm_source=syndication",
       "title": "Speed up CI builds with Meziantou.DeltaBuild"
     },
+    "5d0b7e62-3c1f-4a88-9e47-b1c6f2a0d953": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796308881,
+      "link": "https://www.meziantou.net/rotating-skewing-and-filtering-images.htm?utm_medium=social&utm_source=syndication",
+      "title": "Rotating, skewing, and filtering images"
+    },
     "5fc58373-f267-4a03-bf95-78f837a458e0": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1794865474,
@@ -6569,6 +6581,12 @@
       "first_seen": 1795641375,
       "link": "https://www.meziantou.net/diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Diagnosing latency under load from Aspire metrics with an AI agent"
+    },
+    "cb385207-db2d-41c6-a41c-7e7552cac86a": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796308881,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium=social&utm_source=syndication",
+      "title": "Drawing shapes and text on images"
     },
     "d606afd1-cdc6-44c5-b2d4-60ca4b61d4b0": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -7764,6 +7782,12 @@
       "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-6-automatic-csrf-protection-based-on-fetch-metadata-http-headers/",
       "title": "Automatic CSRF protection based on Fetch Metadata headers: Exploring the .NET 11 preview - Part 6"
     },
+    "https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/": {
+      "blog_name": "Andrew Lock (.NET)",
+      "first_seen": 1796308881,
+      "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/",
+      "title": "The pain of serializing unions and closed class hierarchies with System.Text.Json: Exploring the .NET 11 preview - Part 7"
+    },
     "https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1795374672,
@@ -8016,12 +8040,6 @@
       "link": "https://bradfrost.com/links/post/design-system-maturity-model-zeroheight/",
       "title": "Design System Maturity Model - zeroheight"
     },
-    "https://bradfrost.com/links/post/github-cli-media-in-issues-pull-requests-and-comments-github-changelog/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1793654968,
-      "link": "https://bradfrost.com/links/post/github-cli-media-in-issues-pull-requests-and-comments-github-changelog/",
-      "title": "GitHub CLI: Media in issues, pull requests, and comments - GitHub Changelog"
-    },
     "https://bradfrost.com/links/post/in-your-face-meeting-reminder-app-for-mac-windows-iphone-and-ipad-in-your-face/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1794201015,
@@ -8189,6 +8207,12 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/broken-builds/",
       "title": "How often is the build broken?"
+    },
+    "https://danluu.com/bug-blind/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1796308881,
+      "link": "https://danluu.com/bug-blind/",
+      "title": "Bug blindness"
     },
     "https://danluu.com/bugalytics/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8825,6 +8849,12 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/yegge-predictions/",
       "title": "Steve Yegge's prediction record"
+    },
+    "https://danluu.com/zitron/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1796308881,
+      "link": "https://danluu.com/zitron/",
+      "title": "Ed Zitron's AI prediction track record"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61166": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9780,6 +9810,12 @@
       "link": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
       "title": "EF Core Multiple Result Sets with Stored Procedures"
     },
+    "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796308881,
+      "link": "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/",
+      "title": "Generic C# Methods with Enum Constraints for .NET"
+    },
     "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795763836,
@@ -9797,6 +9833,12 @@
       "first_seen": 1793907546,
       "link": "https://khalidabuhakmeh.com/posts/rails-developers-map-to-dotnet/",
       "title": "Rails to ASP.NET Core: A Developer's Map"
+    },
+    "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796308881,
+      "link": "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/",
+      "title": "Server-Sent Events in ASP.NET Core and .NET 10"
     },
     "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9827,6 +9869,12 @@
       "first_seen": 1794261703,
       "link": "https://blog.angular.dev/signal-value-transforms-routing-essentials-and-video-extension-with-veo-3846cae9283a?source=rss----447683c3d9a3---4",
       "title": "Signal Value Transforms, Routing Essentials, and Video Extension with Veo! \u26a1"
+    },
+    "https://medium.com/p/39ff8e0271a4": {
+      "blog_name": "Angular Blog (Official)",
+      "first_seen": 1796308881,
+      "link": "https://blog.angular.dev/customizing-angular-aria-tabs-quickly-with-google-antigravity-cli-39ff8e0271a4?source=rss----447683c3d9a3---4",
+      "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI"
     },
     "https://medium.com/p/4f1ab881b7a9": {
       "blog_name": "Nathan Curtis (Design Systems)",
@@ -9959,6 +10007,12 @@
       "first_seen": 1795641375,
       "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse"
+    },
+    "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796308881,
+      "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "title": "How Ramp builds with AI"
     },
     "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing": {
       "blog_name": "The Pragmatic Engineer",
@@ -10590,6 +10644,24 @@
       "link": "https://simonwillison.net/2026/Dec/1/ty/",
       "title": "ty 1.0"
     },
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796308881,
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "title": "Datasette Charts: Datasette Advent Day 2"
+    },
+    "https://simonwillison.net/2026/Dec/2/datasette/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796308881,
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "title": "datasette 1.0a47"
+    },
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796308881,
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "title": "Quoting Matthew Prince"
+    },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794373897,
@@ -10764,18 +10836,6 @@
       "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
       "title": "PostgreSQL 19 Released"
     },
-    "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793654968,
-      "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-      "title": "The U.S. Census Bureau and \u201cSuper Intelligence\u201d"
-    },
-    "https://simonwillison.net/2026/Nov/2/llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793684750,
-      "link": "https://simonwillison.net/2026/Nov/2/llm/",
-      "title": "llm 0.37"
-    },
     "https://simonwillison.net/2026/Nov/20/levent-alpoge/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1795203825,
@@ -10944,12 +11004,6 @@
       "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "title": "sqlite-utils 4.2.2"
     },
-    "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793684750,
-      "link": "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/",
-      "title": "I discovered a sound that leaks your exact location (and it's everywhere) - YouTube"
-    },
     "https://simonwillison.net/2026/Nov/3/datasette-agent/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1793820566,
@@ -10967,12 +11021,6 @@
       "first_seen": 1793820566,
       "link": "https://simonwillison.net/2026/Nov/3/llm/",
       "title": "llm 0.37.1"
-    },
-    "https://simonwillison.net/2026/Nov/3/october-newsletter/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793684750,
-      "link": "https://simonwillison.net/2026/Nov/3/october-newsletter/",
-      "title": "October sponsors-only newsletter"
     },
     "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11621,6 +11669,12 @@
       "first_seen": 1794634049,
       "link": "https://www.robinwieruch.de/ai-agentic-code-review/",
       "title": "Agentic Code Review: Pattern Matching for AI"
+    },
+    "https://www.robinwieruch.de/ai-output-someone-elses-input/": {
+      "blog_name": "Robin Wieruch (React/TS)",
+      "first_seen": 1796308881,
+      "link": "https://www.robinwieruch.de/ai-output-someone-elses-input/",
+      "title": "Your AI Output Is Someone Else's Input"
     },
     "https://www.robinwieruch.de/freelance-developer-rate/": {
       "blog_name": "Robin Wieruch (React/TS)",
