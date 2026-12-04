@@ -6600,6 +6600,12 @@
       "link": "https://www.meziantou.net/xpath-for-custom-types-in-dotnet.htm?utm_medium=social&utm_source=syndication",
       "title": "XPath for custom types in .NET"
     },
+    "d77126ce-e1ab-4522-8561-563d0c0aa753": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796389840,
+      "link": "https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium=social&utm_source=syndication",
+      "title": "Generating QR codes and barcodes in .NET"
+    },
     "db5b973e-15f2-48ad-a092-8d6e6fd4947b": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1795203825,
@@ -6611,12 +6617,6 @@
       "first_seen": 1795557715,
       "link": "https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Following a slow request across services with Aspire and an AI agent"
-    },
-    "ecddc843-31c8-4985-bd1d-577552554584": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1793733231,
-      "link": "https://www.meziantou.net/migrating-to-runtime-async.htm?utm_medium=social&utm_source=syndication",
-      "title": "Migrating to runtime async"
     },
     "f7a2c034-1491-48cd-bd75-aba7179d4aa4": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -7860,12 +7860,6 @@
       "link": "https://andrewlock.net/understanding-device-bound-session-credentials/",
       "title": "Understanding Device Bound Session Credentials (DBSC)"
     },
-    "https://andrewlock.net/understanding-lazy-thread-safety-modes/": {
-      "blog_name": "Andrew Lock (.NET)",
-      "first_seen": 1793733231,
-      "link": "https://andrewlock.net/understanding-lazy-thread-safety-modes/",
-      "title": "Understanding Lazy<T> thread safety modes"
-    },
     "https://andrewlock.net/understanding-the-fetch-metadata-http-headers-sec-fetch-site-and-friends/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1794634049,
@@ -7889,12 +7883,6 @@
       "first_seen": 1794113979,
       "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
       "title": "Stop treating agents as one-off projects and start running them as a continuous discipline"
-    },
-    "https://azure.microsoft.com/en-us/blog/?p=54846": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1793769678,
-      "link": "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/",
-      "title": "The Platform Behind the Next AI Breakthrough"
     },
     "https://azure.microsoft.com/en-us/blog/?p=54939": {
       "blog_name": "Microsoft Azure Blog",
@@ -7937,6 +7925,12 @@
       "first_seen": 1795032464,
       "link": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
       "title": "Introducing the new Microsoft IQ: Putting your organization\u2019s intelligence to work in every agent"
+    },
+    "https://azure.microsoft.com/en-us/blog/?p=55651": {
+      "blog_name": "Microsoft Azure Blog",
+      "first_seen": 1796389840,
+      "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026"
     },
     "https://bradfrost.com/blog/post/big-ai-design-systems-course-updates/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8039,6 +8033,12 @@
       "first_seen": 1794634049,
       "link": "https://bradfrost.com/links/post/design-system-maturity-model-zeroheight/",
       "title": "Design System Maturity Model - zeroheight"
+    },
+    "https://bradfrost.com/links/post/github-cli-media-in-issues-pull-requests-and-comments-github-changelog/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796389840,
+      "link": "https://bradfrost.com/links/post/github-cli-media-in-issues-pull-requests-and-comments-github-changelog/",
+      "title": "GitHub CLI: Media in issues, pull requests, and comments - GitHub Changelog"
     },
     "https://bradfrost.com/links/post/in-your-face-meeting-reminder-app-for-mac-windows-iphone-and-ipad-in-your-face/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8855,18 +8855,6 @@
       "first_seen": 1796308881,
       "link": "https://danluu.com/zitron/",
       "title": "Ed Zitron's AI prediction track record"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61166": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1793733231,
-      "link": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026/",
-      "title": "Get Ready for .NET Conf 2026!"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61169": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1793733231,
-      "link": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
-      "title": "Delivering Skills in NuGet packages"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61184": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9840,12 +9828,6 @@
       "link": "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/",
       "title": "Server-Sent Events in ASP.NET Core and .NET 10"
     },
-    "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1793733231,
-      "link": "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/",
-      "title": "GitHub Actions Cron: Skip Builds When No Posts Are Due"
-    },
     "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794548226,
@@ -10014,12 +9996,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
       "title": "How Ramp builds with AI"
     },
-    "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793733231,
-      "link": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
-      "title": "How software engineering is changing: a tale of two eras"
-    },
     "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1794947706,
@@ -10091,6 +10067,12 @@
       "first_seen": 1795118888,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
       "title": "The Pulse: Is Amazon\u2019s writing culture collapsing because of AI?"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796389840,
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal": {
       "blog_name": "The Pragmatic Engineer",
@@ -10656,6 +10638,18 @@
       "link": "https://simonwillison.net/2026/Dec/2/datasette/",
       "title": "datasette 1.0a47"
     },
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796389840,
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+    },
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796389840,
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "title": "datasette-graphql 3.1a0"
+    },
     "https://simonwillison.net/2026/Dec/3/matthew-prince/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -11021,12 +11015,6 @@
       "first_seen": 1793820566,
       "link": "https://simonwillison.net/2026/Nov/3/llm/",
       "title": "llm 0.37.1"
-    },
-    "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793733231,
-      "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too"
     },
     "https://simonwillison.net/2026/Nov/30/week-progress/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11651,6 +11639,126 @@
       "first_seen": 1794634049,
       "link": "https://tkdodo.eu/blog/zustand-and-react-context",
       "title": "Zustand and React Context"
+    },
+    "https://www.angulararchitects.io/en/blog/a2ui-express-token-optimized-generative-uis/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/a2ui-express-token-optimized-generative-uis/",
+      "title": "A2UI Express: Token-Optimized Generative UIs for Local and Cloud Models"
+    },
+    "https://www.angulararchitects.io/en/blog/a2ui-how-ai-generates-dynamic-uis-at-runtime/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/a2ui-how-ai-generates-dynamic-uis-at-runtime/",
+      "title": "A2UI in Angular: How AI Generates Dynamic UIs at Runtime"
+    },
+    "https://www.angulararchitects.io/en/blog/agentic-ui-with-mcp-apps-tool-results-as-interactive-widgets/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/agentic-ui-with-mcp-apps-tool-results-as-interactive-widgets/",
+      "title": "Agentic UI with MCP Apps: Tool Results as Interactive Widgets"
+    },
+    "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/angular-22-2-error-boundaries-router-resources-and-more/",
+      "title": "Angular 22.2: Error Boundaries, Router Resources, and More"
+    },
+    "https://www.angulararchitects.io/en/blog/angular-22-the-most-important-new-features-at-a-glance/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/angular-22-the-most-important-new-features-at-a-glance/",
+      "title": "Angular 22: The Most Important New Features at a Glance"
+    },
+    "https://www.angulararchitects.io/en/blog/architecture-as-a-guardrail-structurally-ruling-out-entire-classes-of-errors/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/architecture-as-a-guardrail-structurally-ruling-out-entire-classes-of-errors/",
+      "title": "Architecture as a Guardrail: Structurally Ruling Out Entire Classes of Errors"
+    },
+    "https://www.angulararchitects.io/en/blog/architecture-beyond-layers-tsarch-for-ai-agents/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/architecture-beyond-layers-tsarch-for-ai-agents/",
+      "title": "Architecture Beyond Layers: tsarch for AI Coding Agents"
+    },
+    "https://www.angulararchitects.io/en/blog/clef-clairic-and-copilotkit-a-promising-trio-and-the-road-to-local-hosting/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/clef-clairic-and-copilotkit-a-promising-trio-and-the-road-to-local-hosting/",
+      "title": "Clef, Clairic, and CopilotKit: A Promising Trio and the Road to Local Hosting"
+    },
+    "https://www.angulararchitects.io/en/blog/copilotkit-the-missing-link-for-agentic-ui-with-angular/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/copilotkit-the-missing-link-for-agentic-ui-with-angular/",
+      "title": "CopilotKit for Angular: The Missing Link for Agentic UI"
+    },
+    "https://www.angulararchitects.io/en/blog/custom-catalogs-in-a2ui-your-own-components-for-ai-generated-uis/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/custom-catalogs-in-a2ui-your-own-components-for-ai-generated-uis/",
+      "title": "Custom Catalogs in A2UI: Your Own Components for AI-Generated UIs"
+    },
+    "https://www.angulararchitects.io/en/blog/fewer-tokens-faster-uis-a2ui-macros-for-local-and-cloud-models/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/fewer-tokens-faster-uis-a2ui-macros-for-local-and-cloud-models/",
+      "title": "Fewer Tokens, Faster UIs: A2UI Macros for Local and Cloud Models"
+    },
+    "https://www.angulararchitects.io/en/blog/how-i-made-my-a2ui-dashboard-300-times-faster/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/how-i-made-my-a2ui-dashboard-300-times-faster/",
+      "title": "A2UI with a DSL: Controllable Dashboards Optimized for Performance"
+    },
+    "https://www.angulararchitects.io/en/blog/implementing-ag-ui-with-angular/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/implementing-ag-ui-with-angular/",
+      "title": "Agentic UI with Angular, CopilotKit, and AG-UI"
+    },
+    "https://www.angulararchitects.io/en/blog/integrating-a2ui-with-ag-ui-in-angular/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/integrating-a2ui-with-ag-ui-in-angular/",
+      "title": "Integrating A2UI with AG-UI and CopilotKit in Angular"
+    },
+    "https://www.angulararchitects.io/en/blog/loop-engineering-with-super-mario-and-twelve-ai-coding-agents/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/loop-engineering-with-super-mario-and-twelve-ai-coding-agents/",
+      "title": "Loop Engineering with Super Mario and Twelve AI Coding Agents"
+    },
+    "https://www.angulararchitects.io/en/blog/mcp-apps-in-angular-with-copilotkit-rich-chat-interfaces-instead-of-text-responses/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/mcp-apps-in-angular-with-copilotkit-rich-chat-interfaces-instead-of-text-responses/",
+      "title": "MCP Apps in Angular with CopilotKit: Rich Chat Interfaces Instead of Text Responses"
+    },
+    "https://www.angulararchitects.io/en/blog/optimizing-agentic-applications-for-local-models-patterns-for-speed-and-reliability/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/optimizing-agentic-applications-for-local-models-patterns-for-speed-and-reliability/",
+      "title": "Optimizing Agentic Applications for Local Models: Patterns for Speed and Reliability"
+    },
+    "https://www.angulararchitects.io/en/blog/reliable-angular-architectures-with-ai-assisted-coding/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/reliable-angular-architectures-with-ai-assisted-coding/",
+      "title": "AI-Assisted Coding: Architecture as an Executable Contract"
+    },
+    "https://www.angulararchitects.io/en/blog/router-resources-loading-data-with-the-angular-router/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/router-resources-loading-data-with-the-angular-router/",
+      "title": "Router Resources: Loading Data with the Angular Router"
+    },
+    "https://www.angulararchitects.io/en/blog/using-jev-for-agentic-ui-just-a-trend-or-a-game-changer/": {
+      "blog_name": "Angular Architects (Manfred Steyer)",
+      "first_seen": 1796389840,
+      "link": "https://www.angulararchitects.io/en/blog/using-jev-for-agentic-ui-just-a-trend-or-a-game-changer/",
+      "title": "Using Jev for Agentic UI: Just a Trend or a Game Changer?"
     },
     "https://www.robinwieruch.de/agentic-code-review-loop/": {
       "blog_name": "Robin Wieruch (React/TS)",
