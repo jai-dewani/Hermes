@@ -5880,12 +5880,6 @@
       "link": "https://nodejs.org/en/blog/vulnerability/november-2022-security-releases",
       "title": "Nov 3 2022 Security Releases"
     },
-    "/blog/vulnerability/november-2026-security-releases?1793746800000": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1793820566,
-      "link": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
-      "title": "Wednesday, November 11, 2026 Security Releases"
-    },
     "/blog/vulnerability/november-2026-security-releases?1794355200000": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794424888,
@@ -6527,12 +6521,6 @@
       "first_seen": 1794865474,
       "link": "https://www.meziantou.net/analyzing-a-dotnet-crash-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Analyzing a .NET crash dump with an AI agent"
-    },
-    "615ba828-ebb8-4bf7-b4e8-634f2efe83ad": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1793820566,
-      "link": "https://www.meziantou.net/sync-vs-async-file-i-o-in-dotnet-raw-throughput-scalability-and-buffer-size.htm?utm_medium=social&utm_source=syndication",
-      "title": "Sync vs Async File I/O in .NET: Raw Throughput, Scalability, and Buffer Size"
     },
     "659b61bb-f756-4415-aaa1-eb90d6dec6d7": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -7608,12 +7596,6 @@
       "link": "http://brooker.co.za/blog/2026/09/28/engineering-system-one.html",
       "title": "Small Decisions: Engineering a Leading Model"
     },
-    "http://brooker.co.za/blog/2026/10/04/encoders": {
-      "blog_name": "Marc Brooker (AWS/Systems)",
-      "first_seen": 1793820566,
-      "link": "http://brooker.co.za/blog/2026/10/04/encoders.html",
-      "title": "Strands Decider: Why Not an Encoder?"
-    },
     "http://brooker.co.za/blog/2026/10/23/animations": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1795414986,
@@ -7860,6 +7842,12 @@
       "link": "https://andrewlock.net/understanding-device-bound-session-credentials/",
       "title": "Understanding Device Bound Session Credentials (DBSC)"
     },
+    "https://andrewlock.net/understanding-lazy-thread-safety-modes/": {
+      "blog_name": "Andrew Lock (.NET)",
+      "first_seen": 1796452610,
+      "link": "https://andrewlock.net/understanding-lazy-thread-safety-modes/",
+      "title": "Understanding Lazy<T> thread safety modes"
+    },
     "https://andrewlock.net/understanding-the-fetch-metadata-http-headers-sec-fetch-site-and-friends/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1794634049,
@@ -7950,6 +7938,12 @@
       "link": "https://bradfrost.com/blog/post/coming-up-for-air/",
       "title": "Coming Up For Air"
     },
+    "https://bradfrost.com/blog/post/fm-1st-groove/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796452610,
+      "link": "https://bradfrost.com/blog/post/fm-1st-groove/",
+      "title": "FM-1st Groove"
+    },
     "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1794865474,
@@ -8015,6 +8009,12 @@
       "first_seen": 1794634049,
       "link": "https://bradfrost.com/blog/post/things-take-the-time-they-take-a-42nd-thought-at-42/",
       "title": "Things Take the Time They Take: A 42nd Thought at 42"
+    },
+    "https://bradfrost.com/links/post/2-shelf-detector-full-tutorial-youtube/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796452610,
+      "link": "https://bradfrost.com/links/post/2-shelf-detector-full-tutorial-youtube/",
+      "title": "(2) Shelf Detector: Full Tutorial - YouTube"
     },
     "https://bradfrost.com/links/post/backyard-designers-draft-your-dream-design-team/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8855,6 +8855,12 @@
       "first_seen": 1796308881,
       "link": "https://danluu.com/zitron/",
       "title": "Ed Zitron's AI prediction track record"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61169": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796452610,
+      "link": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
+      "title": "Delivering Skills in NuGet packages"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61184": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9732,6 +9738,12 @@
       "link": "https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/",
       "title": "Blazor WASM vs Server vs Hybrid: Which Render Mode Should You Use?"
     },
+    "https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796452610,
+      "link": "https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/",
+      "title": "Build and Test a NuGet Package Locally"
+    },
     "https://khalidabuhakmeh.com/posts/collection-expression-arguments-csharp-15/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794548226,
@@ -9827,6 +9839,12 @@
       "first_seen": 1796308881,
       "link": "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/",
       "title": "Server-Sent Events in ASP.NET Core and .NET 10"
+    },
+    "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796452610,
+      "link": "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/",
+      "title": "GitHub Actions Cron: Skip Builds When No Posts Are Due"
     },
     "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9995,6 +10013,12 @@
       "first_seen": 1796308881,
       "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
       "title": "How Ramp builds with AI"
+    },
+    "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796452610,
+      "link": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
+      "title": "How software engineering is changing: a tale of two eras"
     },
     "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers": {
       "blog_name": "The Pragmatic Engineer",
@@ -10656,6 +10680,30 @@
       "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "title": "Quoting Matthew Prince"
     },
+    "https://simonwillison.net/2026/Dec/4/datasette-lite/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796452610,
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)"
+    },
+    "https://simonwillison.net/2026/Dec/4/november/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796452610,
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "title": "November sponsors-only newsletter"
+    },
+    "https://simonwillison.net/2026/Dec/4/talk-python/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796452610,
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11"
+    },
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796452610,
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "title": "Quoting Lawrence Lessig"
+    },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794373897,
@@ -10998,41 +11046,17 @@
       "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "title": "sqlite-utils 4.2.2"
     },
-    "https://simonwillison.net/2026/Nov/3/datasette-agent/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793820566,
-      "link": "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-      "title": "datasette-agent 0.5a0"
-    },
     "https://simonwillison.net/2026/Nov/3/hn-50354278/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794201015,
       "link": "https://simonwillison.net/2026/Nov/3/hn-50354278/",
       "title": "AI is destroying my CS degree"
     },
-    "https://simonwillison.net/2026/Nov/3/llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793820566,
-      "link": "https://simonwillison.net/2026/Nov/3/llm/",
-      "title": "llm 0.37.1"
-    },
     "https://simonwillison.net/2026/Nov/30/week-progress/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796088142,
       "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "title": "Week Progress"
-    },
-    "https://simonwillison.net/2026/Nov/4/datasette-apps/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793820566,
-      "link": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-      "title": "datasette-apps 0.3a0"
-    },
-    "https://simonwillison.net/2026/Nov/4/datasette-llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793820566,
-      "link": "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-      "title": "datasette-llm 0.1a10"
     },
     "https://simonwillison.net/2026/Nov/5/paul-ford/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
