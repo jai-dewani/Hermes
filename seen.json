@@ -7836,6 +7836,12 @@
       "link": "https://andrewlock.net/splitting-the-netescapades-enumgenerators-packages-the-road-to-a-stable-release/",
       "title": "Splitting the NetEscapades.EnumGenerators packages: the road to a stable release"
     },
+    "https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/": {
+      "blog_name": "Andrew Lock (.NET)",
+      "first_seen": 1796587174,
+      "link": "https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/",
+      "title": "Stripping extra dependencies in .NET NativeAOT apps using linker substitutions"
+    },
     "https://andrewlock.net/understanding-device-bound-session-credentials/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1794767772,
@@ -7949,6 +7955,12 @@
       "first_seen": 1794634049,
       "link": "https://bradfrost.com/blog/post/grief-in-the-ai-age/",
       "title": "Grief in the AI Age"
+    },
+    "https://bradfrost.com/blog/post/laser-storm/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796587174,
+      "link": "https://bradfrost.com/blog/post/laser-storm/",
+      "title": "Laser Storm"
     },
     "https://bradfrost.com/blog/post/last-chance-to-get-our-courses-at-pre-release-prices/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8135,12 +8147,6 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/assembly-intrinsics/",
       "title": "Assembly v. intrinsics"
-    },
-    "https://danluu.com/astra-testing/": {
-      "blog_name": "Dan Luu (Hardware/Systems)",
-      "first_seen": 1793991653,
-      "link": "https://danluu.com/astra-testing/",
-      "title": "Test and verification technique effectiveness with GPT-6 Astra"
     },
     "https://danluu.com/bad-decisions/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -9942,12 +9948,6 @@
       "link": "https://medium.com/@nathanacurtis/implementing-slots-in-a-figma-library-a9d6185318c2?source=rss-799c7c7840a------2",
       "title": "Implementing Slots in a Figma Library"
     },
-    "https://medium.com/p/be82fd4a8c87": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1793991653,
-      "link": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
-      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture \u26a1"
-    },
     "https://medium.com/p/e82b28d33423": {
       "blog_name": "Nathan Curtis (Design Systems)",
       "first_seen": 1795591899,
@@ -11057,12 +11057,6 @@
       "first_seen": 1796088142,
       "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "title": "Week Progress"
-    },
-    "https://simonwillison.net/2026/Nov/6/nilay-patel/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1793991653,
-      "link": "https://simonwillison.net/2026/Nov/6/nilay-patel/",
-      "title": "Quoting Nilay Patel"
     },
     "https://simonwillison.net/2026/Nov/7/hn-50407316/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
