@@ -186,6 +186,12 @@
       "link": "https://nodejs.org/en/blog/announcements/nodejs16-eol",
       "title": "Bringing forward the End-of-Life Date for Node.js 16"
     },
+    "/blog/announcements/notable-v8-changes-from-node-js-26-to-27-alpha?1793880000000": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796538180,
+      "link": "https://nodejs.org/en/blog/announcements/notable-v8-changes-from-node-js-26-to-27-alpha",
+      "title": "Notable V8 changes from Node.js 26 to 27 (Alpha)"
+    },
     "/blog/announcements/official-discord-launch-announcement": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -7830,12 +7836,6 @@
       "link": "https://andrewlock.net/splitting-the-netescapades-enumgenerators-packages-the-road-to-a-stable-release/",
       "title": "Splitting the NetEscapades.EnumGenerators packages: the road to a stable release"
     },
-    "https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/": {
-      "blog_name": "Andrew Lock (.NET)",
-      "first_seen": 1793943431,
-      "link": "https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/",
-      "title": "Stripping extra dependencies in .NET NativeAOT apps using linker substitutions"
-    },
     "https://andrewlock.net/understanding-device-bound-session-credentials/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1794767772,
@@ -7853,12 +7853,6 @@
       "first_seen": 1794634049,
       "link": "https://andrewlock.net/understanding-the-fetch-metadata-http-headers-sec-fetch-site-and-friends/",
       "title": "Understanding the Fetch Metadata HTTP headers: Sec-Fetch-Site and friends"
-    },
-    "https://azure.microsoft.com/en-us/blog/?p=54784": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1793943431,
-      "link": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
-      "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads"
     },
     "https://azure.microsoft.com/en-us/blog/?p=54813": {
       "blog_name": "Microsoft Azure Blog",
@@ -7955,12 +7949,6 @@
       "first_seen": 1794634049,
       "link": "https://bradfrost.com/blog/post/grief-in-the-ai-age/",
       "title": "Grief in the AI Age"
-    },
-    "https://bradfrost.com/blog/post/laser-storm/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1793943431,
-      "link": "https://bradfrost.com/blog/post/laser-storm/",
-      "title": "Laser Storm"
     },
     "https://bradfrost.com/blog/post/last-chance-to-get-our-courses-at-pre-release-prices/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8862,6 +8850,18 @@
       "link": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
       "title": "Delivering Skills in NuGet packages"
     },
+    "https://devblogs.microsoft.com/dotnet/?p=61184": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796538180,
+      "link": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+      "title": "Modernize your .NET apps for Windows Arm64 with GitHub Copilot"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61189": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796538180,
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-developer-survey-2026/",
+      "title": "Help Shape the Future of .NET: Take the 2026 .NET Developer Survey"
+    },
     "https://devblogs.microsoft.com/dotnet/?p=61205": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1794338777,
@@ -9149,6 +9149,12 @@
       "first_seen": 1795641375,
       "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/",
       "title": "Hybrid Props For Custom Elements"
+    },
+    "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/": {
+      "blog_name": "Heydon Pickering (Inclusive Design)",
+      "first_seen": 1796538180,
+      "link": "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/",
+      "title": "I am not a developer or an accessibility specialist. Hire me?"
     },
     "https://heydonworks.com/article/i-cant-breathe/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
@@ -9732,6 +9738,12 @@
       "link": "https://khalidabuhakmeh.com/posts/collection-expression-arguments-csharp-15/",
       "title": "Collection Expression Arguments Fix the Comparer Problem in C# 15"
     },
+    "https://khalidabuhakmeh.com/posts/convert-a-string-to-an-int-in-csharp/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796538180,
+      "link": "https://khalidabuhakmeh.com/posts/convert-a-string-to-an-int-in-csharp/",
+      "title": "Convert a String to an Int in C#"
+    },
     "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794512383,
@@ -9803,6 +9815,12 @@
       "first_seen": 1795155243,
       "link": "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/",
       "title": "Localize Minimal API Validation Messages in .NET 11"
+    },
+    "https://khalidabuhakmeh.com/posts/rails-developers-map-to-dotnet/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796538180,
+      "link": "https://khalidabuhakmeh.com/posts/rails-developers-map-to-dotnet/",
+      "title": "Rails to ASP.NET Core: A Developer's Map"
     },
     "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10002,6 +10020,12 @@
       "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
       "title": "Inside Ramp's AI Transformation"
     },
+    "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796538180,
+      "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
+      "title": "Scaling Slack and GitHub with Maude Lemaire"
+    },
     "https://newsletter.pragmaticengineer.com/p/software-correctness": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1794338777,
@@ -10085,12 +10109,6 @@
       "first_seen": 1795286953,
       "link": "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering",
       "title": "The revised rules of engineering management with Will Larson"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-state-of-the-tech-industry-in": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1793943431,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-state-of-the-tech-industry-in",
-      "title": "The state of the tech industry in 2026"
     },
     "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside": {
       "blog_name": "The Pragmatic Engineer",
@@ -10661,6 +10679,18 @@
       "first_seen": 1796452610,
       "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11"
+    },
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796538180,
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)"
+    },
+    "https://simonwillison.net/2026/Dec/5/datasette-llm/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796538180,
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "datasette-llm 0.2a0"
     },
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
