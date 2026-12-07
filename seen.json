@@ -4248,12 +4248,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.10.0",
       "title": "Node.js 26.10.0 (Current)"
     },
-    "/blog/release/v26.11.0?1791384309757": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794027957,
-      "link": "https://nodejs.org/en/blog/release/v26.11.0",
-      "title": "Node.js 26.11.0 (Current)"
-    },
     "/blog/release/v26.11.1?1791417386441": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794072844,
@@ -8148,6 +8142,12 @@
       "link": "https://danluu.com/assembly-intrinsics/",
       "title": "Assembly v. intrinsics"
     },
+    "https://danluu.com/astra-testing/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1796626326,
+      "link": "https://danluu.com/astra-testing/",
+      "title": "Test/verification technique effectiveness with Astra"
+    },
     "https://danluu.com/bad-decisions/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
       "first_seen": 1794634049,
@@ -9726,12 +9726,6 @@
       "link": "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/",
       "title": "Bevel: A Static Site Generator for ASP.NET Core"
     },
-    "https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794027957,
-      "link": "https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/",
-      "title": "Blazor WASM vs Server vs Hybrid: Which Render Mode Should You Use?"
-    },
     "https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796452610,
@@ -9948,6 +9942,12 @@
       "link": "https://medium.com/@nathanacurtis/implementing-slots-in-a-figma-library-a9d6185318c2?source=rss-799c7c7840a------2",
       "title": "Implementing Slots in a Figma Library"
     },
+    "https://medium.com/p/be82fd4a8c87": {
+      "blog_name": "Angular Blog (Official)",
+      "first_seen": 1796626326,
+      "link": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
+      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture \u26a1"
+    },
     "https://medium.com/p/e82b28d33423": {
       "blog_name": "Nathan Curtis (Design Systems)",
       "first_seen": 1795591899,
@@ -9983,12 +9983,6 @@
       "first_seen": 1794548226,
       "link": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems",
       "title": "Building resilient AI-powered software, and planning for when things go wrong"
-    },
-    "https://newsletter.pragmaticengineer.com/p/building-resilient-systems-with-sam": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794027957,
-      "link": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems-with-sam",
-      "title": "Building resilient systems with Sam Newman"
     },
     "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in": {
       "blog_name": "The Pragmatic Engineer",
@@ -10055,12 +10049,6 @@
       "first_seen": 1795557715,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
       "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794027957,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
-      "title": "The Pragmatic Summit 2027"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": {
       "blog_name": "The Pragmatic Engineer",
@@ -10703,6 +10691,18 @@
       "first_seen": 1796452610,
       "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "title": "Quoting Lawrence Lessig"
+    },
+    "https://simonwillison.net/2026/Dec/6/datasette-apps/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796626326,
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)"
+    },
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796626326,
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "LLM UI Smells & How to Avoid Them"
     },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
