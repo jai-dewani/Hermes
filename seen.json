@@ -4254,6 +4254,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.11.0",
       "title": "Node.js 26.11.0 (Current)"
     },
+    "/blog/release/v26.11.1?1791417386441": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796771721,
+      "link": "https://nodejs.org/en/blog/release/v26.11.1",
+      "title": "Node.js 26.11.1 (Current)"
+    },
     "/blog/release/v26.12.0?1791991386239": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -6540,6 +6546,12 @@
       "link": "https://www.meziantou.net/debugging-a-running-dotnet-application-with-windbg-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Debugging a running .NET application with WinDbg and an AI agent"
     },
+    "95af8c51-72ce-4da2-ae46-5d6aa5c499f5": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796771721,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm?utm_medium=social&utm_source=syndication",
+      "title": "Drawing Mermaid and Graphviz diagrams in .NET"
+    },
     "a53b29df-2698-48b1-87f2-35ef3b28fb2c": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1794947706,
@@ -7854,24 +7866,6 @@
       "link": "https://andrewlock.net/understanding-the-fetch-metadata-http-headers-sec-fetch-site-and-friends/",
       "title": "Understanding the Fetch Metadata HTTP headers: Sec-Fetch-Site and friends"
     },
-    "https://azure.microsoft.com/en-us/blog/?p=54813": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1794113979,
-      "link": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200"
-    },
-    "https://azure.microsoft.com/en-us/blog/?p=54831": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1794113979,
-      "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
-      "title": "Stop treating agents as one-off projects and start running them as a continuous discipline"
-    },
-    "https://azure.microsoft.com/en-us/blog/?p=54939": {
-      "blog_name": "Microsoft Azure Blog",
-      "first_seen": 1794159869,
-      "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-      "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry"
-    },
     "https://azure.microsoft.com/en-us/blog/?p=55002": {
       "blog_name": "Microsoft Azure Blog",
       "first_seen": 1795032464,
@@ -8916,6 +8910,12 @@
       "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
       "title": "Add semantic search to Jellyfin with the .NET AI stack"
     },
+    "https://devblogs.microsoft.com/dotnet/?p=61404": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796771721,
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+      "title": ".NET and .NET Framework December 2026 servicing updates"
+    },
     "https://heydonworks.com/article/a-double-edged-sword/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1794767772,
@@ -9816,6 +9816,12 @@
       "link": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
       "title": "EF Core Multiple Result Sets with Stored Procedures"
     },
+    "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1796771721,
+      "link": "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/",
+      "title": "Fix: Antiforgery Token Was Not Provided in ASP.NET Core"
+    },
     "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796308881,
@@ -10098,12 +10104,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models"
     },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794159869,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal",
-      "title": "The Pulse: new trend of building \u201cinternal vibe-coding apps\u201d at tech companies"
-    },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1794767772,
@@ -10127,6 +10127,12 @@
       "first_seen": 1794634049,
       "link": "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside",
       "title": "Uber\u2019s AI infra, from the inside"
+    },
+    "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796771721,
+      "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "title": "What\u2019s a \u201csoftware factory\u201d anyway?"
     },
     "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers": {
       "blog_name": "The Pragmatic Engineer",
@@ -10746,6 +10752,18 @@
       "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "title": "A web app for running live transcription through Cohere Transcribe 2"
     },
+    "https://simonwillison.net/2026/Dec/8/anthropic/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796771721,
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "title": "Quoting Anthropic"
+    },
+    "https://simonwillison.net/2026/Dec/8/earshot/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796771721,
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "title": "Earshot: speech to text that stays on your device"
+    },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794373897,
@@ -11105,12 +11123,6 @@
       "first_seen": 1794201015,
       "link": "https://simonwillison.net/2026/Nov/7/hn-50407316/",
       "title": "Terry Pratchett's Study"
-    },
-    "https://simonwillison.net/2026/Nov/7/link-rel-next/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794113979,
-      "link": "https://simonwillison.net/2026/Nov/7/link-rel-next/",
-      "title": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages"
     },
     "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
