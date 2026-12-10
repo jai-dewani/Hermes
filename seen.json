@@ -3804,6 +3804,12 @@
       "link": "https://nodejs.org/en/blog/release/v22.23.5",
       "title": "Node.js 22.23.5 (LTS)"
     },
+    "/blog/release/v22.24.0?1796806642493": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796870095,
+      "link": "https://nodejs.org/en/blog/release/v22.24.0",
+      "title": "Node.js 22.24.0 (LTS)"
+    },
     "/blog/release/v22.3.0": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -4062,12 +4068,6 @@
       "link": "https://nodejs.org/en/blog/release/v24.20.0",
       "title": "Node.js 24.20.0 (LTS)"
     },
-    "/blog/release/v24.21.0?1788954920945": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794261703,
-      "link": "https://nodejs.org/en/blog/release/v24.21.0",
-      "title": "Node.js 24.21.0 (LTS)"
-    },
     "/blog/release/v24.22.0?1791991608742": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -4097,6 +4097,12 @@
       "first_seen": 1796088142,
       "link": "https://nodejs.org/en/blog/release/v24.23.0",
       "title": "Node.js 24.23.0 (LTS)"
+    },
+    "/blog/release/v24.24.0?1796806646532": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796870095,
+      "link": "https://nodejs.org/en/blog/release/v24.24.0",
+      "title": "Node.js 24.24.0 (LTS)"
     },
     "/blog/release/v24.3.0?1750806350672": {
       "blog_name": "Node.js Blog (Official)",
@@ -4290,6 +4296,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.14.0",
       "title": "Node.js 26.14.0 (LTS)"
     },
+    "/blog/release/v26.15.0?1796806656078": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796870095,
+      "link": "https://nodejs.org/en/blog/release/v26.15.0",
+      "title": "Node.js 26.15.0 (LTS)"
+    },
     "/blog/release/v26.2.0?1779282208511": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -4350,12 +4362,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.8.1",
       "title": "Node.js 26.8.1 (Current)"
     },
-    "/blog/release/v26.8.2?1788970157773": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794261703,
-      "link": "https://nodejs.org/en/blog/release/v26.8.2",
-      "title": "Node.js 26.8.2 (Current)"
-    },
     "/blog/release/v26.9.0?1789582662027": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794898901,
@@ -4385,6 +4391,12 @@
       "first_seen": 1795727062,
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
       "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)"
+    },
+    "/blog/release/v27.0.0-alpha.0.3.0?1796860018349": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796870095,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)"
     },
     "/blog/release/v4.0.0": {
       "blog_name": "Node.js Blog (Official)",
@@ -6510,12 +6522,6 @@
       "link": "https://www.meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Finding slow requests with Aspire and an AI agent"
     },
-    "420637e0-ec92-487f-9503-9f959ddc9a3e": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1794261703,
-      "link": "https://www.meziantou.net/speed-up-ci-builds-with-meziantou-deltabuild.htm?utm_medium=social&utm_source=syndication",
-      "title": "Speed up CI builds with Meziantou.DeltaBuild"
-    },
     "5d0b7e62-3c1f-4a88-9e47-b1c6f2a0d953": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796308881,
@@ -6545,6 +6551,12 @@
       "first_seen": 1796693409,
       "link": "https://www.meziantou.net/fuzzing-dotnet-libraries-with-sharpfuzz.htm?utm_medium=social&utm_source=syndication",
       "title": "Fuzzing .NET libraries with SharpFuzz and libFuzzer"
+    },
+    "8e7ca100-c59b-4fad-b22b-63b5852b453c": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796870095,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium=social&utm_source=syndication",
+      "title": "Creating charts as SVG, images, and PDF"
     },
     "92b20012-b7fe-400e-9d3d-0f3108b1aad8": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -8004,11 +8016,11 @@
       "link": "https://bradfrost.com/blog/post/navigating-this-moment-together/",
       "title": "Community matters more than ever"
     },
-    "https://bradfrost.com/blog/post/our-ai-design-systems-course-is-complete/": {
+    "https://bradfrost.com/blog/post/playing-my-world-helsinki-cathedral/": {
       "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1794261703,
-      "link": "https://bradfrost.com/blog/post/our-ai-design-systems-course-is-complete/",
-      "title": "Our AI & Design Systems Course Is COMPLETE!"
+      "first_seen": 1796870095,
+      "link": "https://bradfrost.com/blog/post/playing-my-world-helsinki-cathedral/",
+      "title": "Playing My World: Helsinki Cathedral"
     },
     "https://bradfrost.com/blog/post/skills-to-pay-the-bills/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8051,6 +8063,12 @@
       "first_seen": 1796389840,
       "link": "https://bradfrost.com/links/post/github-cli-media-in-issues-pull-requests-and-comments-github-changelog/",
       "title": "GitHub CLI: Media in issues, pull requests, and comments - GitHub Changelog"
+    },
+    "https://bradfrost.com/links/post/in-your-face-meeting-reminder-app-for-mac-windows-iphone-and-ipad-in-your-face/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796870095,
+      "link": "https://bradfrost.com/links/post/in-your-face-meeting-reminder-app-for-mac-windows-iphone-and-ipad-in-your-face/",
+      "title": "In Your Face - Meeting reminder app for Mac, Windows, iPhone, and iPad | In Your Face"
     },
     "https://bradfrost.com/links/post/just-you-wait-by-chris-shiflett/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8105,12 +8123,6 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/3c-conflict/",
       "title": "Data alignment and caches"
-    },
-    "https://danluu.com/agentic-testing/": {
-      "blog_name": "Dan Luu (Hardware/Systems)",
-      "first_seen": 1794261703,
-      "link": "https://danluu.com/agentic-testing/",
-      "title": "How well do agents use test and verification techniques?"
     },
     "https://danluu.com/ai-bias/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8927,6 +8939,12 @@
       "first_seen": 1796693409,
       "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
       "title": "Add semantic search to Jellyfin with the .NET AI stack"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61396": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1796870095,
+      "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "title": "Serve open models with vLLM, .NET, and Aspire"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61404": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9894,12 +9912,6 @@
       "link": "https://medium.com/@nathanacurtis/component-examples-as-data-11f56b1b9130?source=rss-799c7c7840a------2",
       "title": "Component Examples as Data"
     },
-    "https://medium.com/p/3846cae9283a": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1794261703,
-      "link": "https://blog.angular.dev/signal-value-transforms-routing-essentials-and-video-extension-with-veo-3846cae9283a?source=rss----447683c3d9a3---4",
-      "title": "Signal Value Transforms, Routing Essentials, and Video Extension with Veo! \u26a1"
-    },
     "https://medium.com/p/39ff8e0271a4": {
       "blog_name": "Angular Blog (Official)",
       "first_seen": 1796308881,
@@ -10019,6 +10031,12 @@
       "first_seen": 1795763836,
       "link": "https://newsletter.pragmaticengineer.com/p/ai-sre",
       "title": "AI SRE: what is it, how could it change on-call \u2013 and does it work?"
+    },
+    "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796870095,
+      "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway"
     },
     "https://newsletter.pragmaticengineer.com/p/building-resilient-systems": {
       "blog_name": "The Pragmatic Engineer",
@@ -10752,6 +10770,12 @@
       "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
       "title": "datasette-llm 0.3a0"
     },
+    "https://simonwillison.net/2026/Dec/7/datasette-release-notes/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796870095,
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "title": "Datasette release notes to Markdown"
+    },
     "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796626326,
@@ -10794,6 +10818,18 @@
       "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
       "title": "The Datasette JSON API (Datasette Advent Day 8)"
     },
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796870095,
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "title": "datasette-llama-server-mac 1.1.1a0"
+    },
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796870095,
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "title": "datasette-llama-server 0.1a0"
+    },
     "https://simonwillison.net/2026/Dec/9/datasette/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796811194,
@@ -10805,6 +10841,12 @@
       "first_seen": 1796811194,
       "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
       "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+    },
+    "https://simonwillison.net/2026/Dec/9/running-local-llms/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796870095,
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
     },
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11837,12 +11879,6 @@
       "first_seen": 1796389840,
       "link": "https://www.angulararchitects.io/en/blog/using-jev-for-agentic-ui-just-a-trend-or-a-game-changer/",
       "title": "Using Jev for Agentic UI: Just a Trend or a Game Changer?"
-    },
-    "https://www.robinwieruch.de/agentic-code-review-loop/": {
-      "blog_name": "Robin Wieruch (React/TS)",
-      "first_seen": 1794261703,
-      "link": "https://www.robinwieruch.de/agentic-code-review-loop/",
-      "title": "Toward a Self-Improving Agentic Code Review Loop"
     },
     "https://www.robinwieruch.de/agentic-coding-bet-on-primitives/": {
       "blog_name": "Robin Wieruch (React/TS)",
