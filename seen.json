@@ -4068,6 +4068,12 @@
       "link": "https://nodejs.org/en/blog/release/v24.20.0",
       "title": "Node.js 24.20.0 (LTS)"
     },
+    "/blog/release/v24.21.0?1788954920945": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796966964,
+      "link": "https://nodejs.org/en/blog/release/v24.21.0",
+      "title": "Node.js 24.21.0 (LTS)"
+    },
     "/blog/release/v24.22.0?1791991608742": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -4361,6 +4367,12 @@
       "first_seen": 1795727062,
       "link": "https://nodejs.org/en/blog/release/v26.8.1",
       "title": "Node.js 26.8.1 (Current)"
+    },
+    "/blog/release/v26.8.2?1788970157773": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1796966964,
+      "link": "https://nodejs.org/en/blog/release/v26.8.2",
+      "title": "Node.js 26.8.2 (Current)"
     },
     "/blog/release/v26.9.0?1789582662027": {
       "blog_name": "Node.js Blog (Official)",
@@ -6630,6 +6642,12 @@
       "link": "https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Following a slow request across services with Aspire and an AI agent"
     },
+    "e474fd2b-e8fd-4fe8-b47f-293c5a7e104d": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1796966964,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm?utm_medium=social&utm_source=syndication",
+      "title": "A headless browser written in .NET"
+    },
     "f7a2c034-1491-48cd-bd75-aba7179d4aa4": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796206848,
@@ -8016,6 +8034,12 @@
       "link": "https://bradfrost.com/blog/post/navigating-this-moment-together/",
       "title": "Community matters more than ever"
     },
+    "https://bradfrost.com/blog/post/our-ai-design-systems-course-is-complete/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1796966964,
+      "link": "https://bradfrost.com/blog/post/our-ai-design-systems-course-is-complete/",
+      "title": "Our AI & Design Systems Course Is COMPLETE!"
+    },
     "https://bradfrost.com/blog/post/playing-my-world-helsinki-cathedral/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1796870095,
@@ -8045,12 +8069,6 @@
       "first_seen": 1794634049,
       "link": "https://bradfrost.com/links/post/backyard-designers-draft-your-dream-design-team/",
       "title": "Backyard Designers: Draft Your Dream Design Team"
-    },
-    "https://bradfrost.com/links/post/code-snack/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1794373897,
-      "link": "https://bradfrost.com/links/post/code-snack/",
-      "title": "Code Snack"
     },
     "https://bradfrost.com/links/post/design-system-maturity-model-zeroheight/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8123,6 +8141,12 @@
       "first_seen": 1794634049,
       "link": "https://danluu.com/3c-conflict/",
       "title": "Data alignment and caches"
+    },
+    "https://danluu.com/agentic-testing/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1796966964,
+      "link": "https://danluu.com/agentic-testing/",
+      "title": "How well do agents use test/verification techniques?"
     },
     "https://danluu.com/ai-bias/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8891,18 +8915,6 @@
       "first_seen": 1796538180,
       "link": "https://devblogs.microsoft.com/dotnet/dotnet-developer-survey-2026/",
       "title": "Help Shape the Future of .NET: Take the 2026 .NET Developer Survey"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61205": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1794338777,
-      "link": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-      "title": "Announcing .NET 11"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61211": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1794338777,
-      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/",
-      "title": ".NET and .NET Framework November 2026 servicing updates"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61260": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9804,12 +9816,6 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/",
       "title": "C# 15 Union Types: Build Serializable Workflows"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794338777,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/",
-      "title": "C# Cheat Sheet: Modern Syntax Reference with Examples"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794947706,
@@ -9911,6 +9917,12 @@
       "first_seen": 1794634049,
       "link": "https://medium.com/@nathanacurtis/component-examples-as-data-11f56b1b9130?source=rss-799c7c7840a------2",
       "title": "Component Examples as Data"
+    },
+    "https://medium.com/p/3846cae9283a": {
+      "blog_name": "Angular Blog (Official)",
+      "first_seen": 1796966964,
+      "link": "https://blog.angular.dev/signal-value-transforms-routing-essentials-and-video-extension-with-veo-3846cae9283a?source=rss----447683c3d9a3---4",
+      "title": "Signal Value Transforms, Routing Essentials, and Video Extension with Veo! \u26a1"
     },
     "https://medium.com/p/39ff8e0271a4": {
       "blog_name": "Angular Blog (Official)",
@@ -10080,12 +10092,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
       "title": "Scaling Slack and GitHub with Maude Lemaire"
     },
-    "https://newsletter.pragmaticengineer.com/p/software-correctness": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794338777,
-      "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
-      "title": "Software correctness & supply chain security, with Sean Allen"
-    },
     "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1794865474,
@@ -10115,6 +10121,12 @@
       "first_seen": 1796693409,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
       "title": "The Pragmatic Summit 2027"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1796966964,
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": {
       "blog_name": "The Pragmatic Engineer",
@@ -10686,6 +10698,30 @@
       "link": "https://simonwillison.net/2026/Dec/1/ty/",
       "title": "ty 1.0"
     },
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796966964,
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "title": "Quoting Claude Model 4"
+    },
+    "https://simonwillison.net/2026/Dec/10/donate/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796966964,
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "title": "PSF Fundraiser campaign for 2026"
+    },
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796966964,
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
+    },
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1796966964,
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "title": "sqlite-utils 4.3"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -10847,30 +10883,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/10/llm-gemini/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794373897,
-      "link": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
-      "title": "llm-gemini 0.36"
-    },
-    "https://simonwillison.net/2026/Nov/10/muse-ember/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794338777,
-      "link": "https://simonwillison.net/2026/Nov/10/muse-ember/",
-      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember"
-    },
-    "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794291934,
-      "link": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
-      "title": "Quoting Prompting Claude Fable 5.2"
-    },
-    "https://simonwillison.net/2026/Nov/10/yonkers-rises/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794338777,
-      "link": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
-      "title": "Yonkers Rises"
     },
     "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11195,18 +11207,6 @@
       "first_seen": 1796088142,
       "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "title": "Week Progress"
-    },
-    "https://simonwillison.net/2026/Nov/9/llm-anthropic/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794291934,
-      "link": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-      "title": "llm-anthropic 0.31"
-    },
-    "https://simonwillison.net/2026/Nov/9/mysterious-beeps/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794291934,
-      "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-      "title": "Locating the source of a mysterious beep with Claude"
     },
     "https://tkdodo.eu/blog/2021-in-review": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
@@ -11879,6 +11879,12 @@
       "first_seen": 1796389840,
       "link": "https://www.angulararchitects.io/en/blog/using-jev-for-agentic-ui-just-a-trend-or-a-game-changer/",
       "title": "Using Jev for Agentic UI: Just a Trend or a Game Changer?"
+    },
+    "https://www.robinwieruch.de/agentic-code-review-loop/": {
+      "blog_name": "Robin Wieruch (React/TS)",
+      "first_seen": 1796966964,
+      "link": "https://www.robinwieruch.de/agentic-code-review-loop/",
+      "title": "Toward a Self-Improving Agentic Code Review Loop"
     },
     "https://www.robinwieruch.de/agentic-coding-bet-on-primitives/": {
       "blog_name": "Robin Wieruch (React/TS)",
