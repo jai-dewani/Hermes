@@ -3798,12 +3798,6 @@
       "link": "https://nodejs.org/en/blog/release/v22.23.4",
       "title": "Node.js 22.23.4 (LTS)"
     },
-    "/blog/release/v22.23.5?1794415498310": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794424888,
-      "link": "https://nodejs.org/en/blog/release/v22.23.5",
-      "title": "Node.js 22.23.5 (LTS)"
-    },
     "/blog/release/v22.24.0?1796806642493": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796870095,
@@ -4092,12 +4086,6 @@
       "link": "https://nodejs.org/en/blog/release/v24.22.2",
       "title": "Node.js 24.22.2 (LTS)"
     },
-    "/blog/release/v24.22.3?1794415511877": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794424888,
-      "link": "https://nodejs.org/en/blog/release/v24.22.3",
-      "title": "Node.js 24.22.3 (LTS)"
-    },
     "/blog/release/v24.23.0?1796080114608": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796088142,
@@ -4289,12 +4277,6 @@
       "first_seen": 1795848597,
       "link": "https://nodejs.org/en/blog/release/v26.13.0",
       "title": "Node.js 26.13.0 (LTS)"
-    },
-    "/blog/release/v26.13.1?1794415520703": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794424888,
-      "link": "https://nodejs.org/en/blog/release/v26.13.1",
-      "title": "Node.js 26.13.1 (LTS)"
     },
     "/blog/release/v26.14.0?1796080098588": {
       "blog_name": "Node.js Blog (Official)",
@@ -5910,12 +5892,6 @@
       "link": "https://nodejs.org/en/blog/vulnerability/november-2022-security-releases",
       "title": "Nov 3 2022 Security Releases"
     },
-    "/blog/vulnerability/november-2026-security-releases?1794355200000": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794424888,
-      "link": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
-      "title": "Wednesday, November 11, 2026 Security Releases"
-    },
     "/blog/vulnerability/npm-tokens-leak-march-2016": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794634049,
@@ -6569,6 +6545,12 @@
       "first_seen": 1796870095,
       "link": "https://www.meziantou.net/exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm?utm_medium=social&utm_source=syndication",
       "title": "Creating charts as SVG, images, and PDF"
+    },
+    "8fd058da-dc68-4cc1-939e-7f60f4d608a6": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1797052992,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm?utm_medium=social&utm_source=syndication",
+      "title": "Rendering HTML to images and PDF with a headless browser written in .NET"
     },
     "92b20012-b7fe-400e-9d3d-0f3108b1aad8": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -8070,6 +8052,18 @@
       "link": "https://bradfrost.com/links/post/backyard-designers-draft-your-dream-design-team/",
       "title": "Backyard Designers: Draft Your Dream Design Team"
     },
+    "https://bradfrost.com/links/post/ben-callahan/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1797052992,
+      "link": "https://bradfrost.com/links/post/ben-callahan/",
+      "title": "Ben Callahan"
+    },
+    "https://bradfrost.com/links/post/code-snack/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1797052992,
+      "link": "https://bradfrost.com/links/post/code-snack/",
+      "title": "Code Snack"
+    },
     "https://bradfrost.com/links/post/design-system-maturity-model-zeroheight/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1794634049,
@@ -8915,6 +8909,18 @@
       "first_seen": 1796538180,
       "link": "https://devblogs.microsoft.com/dotnet/dotnet-developer-survey-2026/",
       "title": "Help Shape the Future of .NET: Take the 2026 .NET Developer Survey"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61205": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1797052992,
+      "link": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "title": "Announcing .NET 11"
+    },
+    "https://devblogs.microsoft.com/dotnet/?p=61211": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1797052992,
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/",
+      "title": ".NET and .NET Framework November 2026 servicing updates"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61260": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9816,6 +9822,12 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/",
       "title": "C# 15 Union Types: Build Serializable Workflows"
     },
+    "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797052992,
+      "link": "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/",
+      "title": "C# Cheat Sheet: Modern Syntax Reference with Examples"
+    },
     "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1794947706,
@@ -9893,6 +9905,12 @@
       "first_seen": 1796308881,
       "link": "https://khalidabuhakmeh.com/posts/server-sent-events-in-aspnet-core-and-dotnet-10/",
       "title": "Server-Sent Events in ASP.NET Core and .NET 10"
+    },
+    "https://khalidabuhakmeh.com/posts/ship-agent-skills-in-a-nuget-package/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797052992,
+      "link": "https://khalidabuhakmeh.com/posts/ship-agent-skills-in-a-nuget-package/",
+      "title": "Ship Agent Skills and a Spectre.Console Card in a NuGet Package"
     },
     "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10008,6 +10026,12 @@
       "link": "https://medium.com/@nathanacurtis/implementing-slots-in-a-figma-library-a9d6185318c2?source=rss-799c7c7840a------2",
       "title": "Implementing Slots in a Figma Library"
     },
+    "https://medium.com/p/ac07050176d7": {
+      "blog_name": "Angular Blog (Official)",
+      "first_seen": 1797052992,
+      "link": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery \u26a1"
+    },
     "https://medium.com/p/be82fd4a8c87": {
       "blog_name": "Angular Blog (Official)",
       "first_seen": 1796626326,
@@ -10091,6 +10115,12 @@
       "first_seen": 1796538180,
       "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
       "title": "Scaling Slack and GitHub with Maude Lemaire"
+    },
+    "https://newsletter.pragmaticengineer.com/p/software-correctness": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797052992,
+      "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+      "title": "Software correctness & supply chain security, with Sean Allen"
     },
     "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes": {
       "blog_name": "The Pragmatic Engineer",
@@ -10722,6 +10752,30 @@
       "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
       "title": "sqlite-utils 4.3"
     },
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797052992,
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+    },
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797052992,
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "title": "datasette-graphql 3.2a0"
+    },
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797052992,
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra"
+    },
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797052992,
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -10884,12 +10938,6 @@
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
     },
-    "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794424888,
-      "link": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
-      "title": "Anthropic's IPO roadshow video"
-    },
     "https://simonwillison.net/2026/Nov/11/aws-emulator/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794464124,
@@ -10901,18 +10949,6 @@
       "first_seen": 1794464124,
       "link": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
       "title": "Gemini Decisions API"
-    },
-    "https://simonwillison.net/2026/Nov/11/llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794424888,
-      "link": "https://simonwillison.net/2026/Nov/11/llm/",
-      "title": "llm 0.37.2"
-    },
-    "https://simonwillison.net/2026/Nov/11/tools-tags/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794424888,
-      "link": "https://simonwillison.net/2026/Nov/11/tools-tags/",
-      "title": "Browse tools.simonwillison.net by tag"
     },
     "https://simonwillison.net/2026/Nov/12/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
