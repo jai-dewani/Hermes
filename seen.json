@@ -3798,6 +3798,12 @@
       "link": "https://nodejs.org/en/blog/release/v22.23.4",
       "title": "Node.js 22.23.4 (LTS)"
     },
+    "/blog/release/v22.23.5?1794415498310": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797134487,
+      "link": "https://nodejs.org/en/blog/release/v22.23.5",
+      "title": "Node.js 22.23.5 (LTS)"
+    },
     "/blog/release/v22.24.0?1796806642493": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796870095,
@@ -4086,6 +4092,12 @@
       "link": "https://nodejs.org/en/blog/release/v24.22.2",
       "title": "Node.js 24.22.2 (LTS)"
     },
+    "/blog/release/v24.22.3?1794415511877": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797134487,
+      "link": "https://nodejs.org/en/blog/release/v24.22.3",
+      "title": "Node.js 24.22.3 (LTS)"
+    },
     "/blog/release/v24.23.0?1796080114608": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796088142,
@@ -4278,6 +4290,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.13.0",
       "title": "Node.js 26.13.0 (LTS)"
     },
+    "/blog/release/v26.13.1?1794415520703": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797134487,
+      "link": "https://nodejs.org/en/blog/release/v26.13.1",
+      "title": "Node.js 26.13.1 (LTS)"
+    },
     "/blog/release/v26.14.0?1796080098588": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796088142,
@@ -4367,12 +4385,6 @@
       "first_seen": 1795982646,
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
       "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
-    },
-    "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794512383,
-      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
-      "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)"
     },
     "/blog/release/v27.0.0-alpha.0.1.1?1794904867602": {
       "blog_name": "Node.js Blog (Official)",
@@ -5891,6 +5903,12 @@
       "first_seen": 1794634049,
       "link": "https://nodejs.org/en/blog/vulnerability/november-2022-security-releases",
       "title": "Nov 3 2022 Security Releases"
+    },
+    "/blog/vulnerability/november-2026-security-releases?1794355200000": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797134487,
+      "link": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
+      "title": "Wednesday, November 11, 2026 Security Releases"
     },
     "/blog/vulnerability/npm-tokens-leak-march-2016": {
       "blog_name": "Node.js Blog (Official)",
@@ -9816,12 +9834,6 @@
       "link": "https://khalidabuhakmeh.com/posts/convert-a-string-to-an-int-in-csharp/",
       "title": "Convert a String to an Int in C#"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794512383,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/",
-      "title": "C# 15 Union Types: Build Serializable Workflows"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1797052992,
@@ -9857,12 +9869,6 @@
       "first_seen": 1795203825,
       "link": "https://khalidabuhakmeh.com/posts/csharp-write-to-file/",
       "title": "C# Write to File: WriteAllText, WriteAllLines, AppendAllText, and StreamWriter"
-    },
-    "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794512383,
-      "link": "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/",
-      "title": "Directory.Build.props: Share Settings Across .NET Projects"
     },
     "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10187,12 +10193,6 @@
       "first_seen": 1794767772,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
       "title": "The Pulse: OpenAI software engineer accused of spying"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794512383,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-      "title": "The Pulse: What can we learn from the Railway hack?"
     },
     "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering": {
       "blog_name": "The Pragmatic Engineer",
@@ -10776,6 +10776,18 @@
       "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "title": "Unpatched critical vulnerabilities in orjson"
     },
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797134487,
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "datasette-auth-atproto 0.1"
+    },
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797134487,
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -10937,18 +10949,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/11/aws-emulator/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794464124,
-      "link": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-      "title": "aws-emulator"
-    },
-    "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794464124,
-      "link": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-      "title": "Gemini Decisions API"
     },
     "https://simonwillison.net/2026/Nov/12/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
