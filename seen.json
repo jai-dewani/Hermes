@@ -4386,6 +4386,12 @@
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
       "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
     },
+    "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797218840,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
+      "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)"
+    },
     "/blog/release/v27.0.0-alpha.0.1.1?1794904867602": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1794947706,
@@ -7968,6 +7974,12 @@
       "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026"
     },
+    "https://azure.microsoft.com/en-us/blog/?p=55747": {
+      "blog_name": "Microsoft Azure Blog",
+      "first_seen": 1797218840,
+      "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications"
+    },
     "https://bradfrost.com/blog/post/big-ai-design-systems-course-updates/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1794634049,
@@ -9822,17 +9834,17 @@
       "link": "https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/",
       "title": "Build and Test a NuGet Package Locally"
     },
-    "https://khalidabuhakmeh.com/posts/collection-expression-arguments-csharp-15/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794548226,
-      "link": "https://khalidabuhakmeh.com/posts/collection-expression-arguments-csharp-15/",
-      "title": "Collection Expression Arguments Fix the Comparer Problem in C# 15"
-    },
     "https://khalidabuhakmeh.com/posts/convert-a-string-to-an-int-in-csharp/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796538180,
       "link": "https://khalidabuhakmeh.com/posts/convert-a-string-to-an-int-in-csharp/",
       "title": "Convert a String to an Int in C#"
+    },
+    "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797218840,
+      "link": "https://khalidabuhakmeh.com/posts/csharp-15-union-workflows/",
+      "title": "C# 15 Union Types: Build Serializable Workflows"
     },
     "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9858,17 +9870,17 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/",
       "title": "C# Nullable Reference Types and #nullable enable Explained"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-read-excel-file/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794548226,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-read-excel-file/",
-      "title": "Read an Excel File in C#: ExcelDataReader, ClosedXML, and No-Library OpenXML"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-write-to-file/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795203825,
       "link": "https://khalidabuhakmeh.com/posts/csharp-write-to-file/",
       "title": "C# Write to File: WriteAllText, WriteAllLines, AppendAllText, and StreamWriter"
+    },
+    "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797218840,
+      "link": "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/",
+      "title": "Directory.Build.props: Share Settings Across .NET Projects"
     },
     "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -9923,12 +9935,6 @@
       "first_seen": 1796452610,
       "link": "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/",
       "title": "GitHub Actions Cron: Skip Builds When No Posts Are Due"
-    },
-    "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794548226,
-      "link": "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api/",
-      "title": "Swap System.Text.Json for REDox in a Minimal API"
     },
     "https://medium.com/p/05440da623ad": {
       "blog_name": "Angular Blog (Official)",
@@ -10080,12 +10086,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
       "title": "Building a bare-metal cloud provider with 48 people: Railway"
     },
-    "https://newsletter.pragmaticengineer.com/p/building-resilient-systems": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794548226,
-      "link": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems",
-      "title": "Building resilient AI-powered software, and planning for when things go wrong"
-    },
     "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1795641375,
@@ -10193,6 +10193,12 @@
       "first_seen": 1794767772,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
       "title": "The Pulse: OpenAI software engineer accused of spying"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797218840,
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
+      "title": "The Pulse: What can we learn from the Railway hack?"
     },
     "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering": {
       "blog_name": "The Pragmatic Engineer",
@@ -10788,6 +10794,18 @@
       "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
     },
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797218840,
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+    },
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797218840,
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -10949,12 +10967,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/12/llm-gemini/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794548226,
-      "link": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-      "title": "llm-gemini 0.37"
     },
     "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
