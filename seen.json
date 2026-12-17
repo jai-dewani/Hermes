@@ -4374,12 +4374,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.8.2",
       "title": "Node.js 26.8.2 (Current)"
     },
-    "/blog/release/v26.9.0?1789582662027": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794898901,
-      "link": "https://nodejs.org/en/blog/release/v26.9.0",
-      "title": "Node.js 26.9.0 (Current)"
-    },
     "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1795982646,
@@ -6540,6 +6534,12 @@
       "link": "https://www.meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Finding slow requests with Aspire and an AI agent"
     },
+    "3938a426-0f04-413b-b750-7b1f1c033cdd": {
+      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
+      "first_seen": 1797529506,
+      "link": "https://www.meziantou.net/exploring-meziantou-framework-running-webassembly-modules-in-dotnet.htm?utm_medium=social&utm_source=syndication",
+      "title": "Running WebAssembly modules in .NET"
+    },
     "5d0b7e62-3c1f-4a88-9e47-b1c6f2a0d953": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796308881,
@@ -7662,6 +7662,12 @@
       "link": "http://brooker.co.za/blog/2026/10/23/animations.html",
       "title": "Animations for System Builders: Metastability and Lost Writes"
     },
+    "http://brooker.co.za/blog/2026/11/16/understanding": {
+      "blog_name": "Marc Brooker (AWS/Systems)",
+      "first_seen": 1797529506,
+      "link": "http://brooker.co.za/blog/2026/11/16/understanding.html",
+      "title": "What does it mean to understand what we built?"
+    },
     "http://brooker.co.za/blog/2026/11/18/workload-mix": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1795032464,
@@ -7985,6 +7991,12 @@
       "first_seen": 1796452610,
       "link": "https://bradfrost.com/blog/post/fm-1st-groove/",
       "title": "FM-1st Groove"
+    },
+    "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1797529506,
+      "link": "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/",
+      "title": "Foundations matter more than ever"
     },
     "https://bradfrost.com/blog/post/laser-storm/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -9534,6 +9546,12 @@
       "link": "https://heydonworks.com/article/the-datalist-element/",
       "title": "The datalist element"
     },
+    "https://heydonworks.com/article/the-dd-element/": {
+      "blog_name": "Heydon Pickering (Inclusive Design)",
+      "first_seen": 1797529506,
+      "link": "https://heydonworks.com/article/the-dd-element/",
+      "title": "The dd element"
+    },
     "https://heydonworks.com/article/the-flexbox-holy-albatross-reincarnated/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1797454329,
@@ -10109,6 +10127,12 @@
       "first_seen": 1797052992,
       "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
       "title": "Software correctness & supply chain security, with Sean Allen"
+    },
+    "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797529506,
+      "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
+      "title": "Software engineering after code becomes cheap with Satya Nadella"
     },
     "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and": {
       "blog_name": "The Pragmatic Engineer",
@@ -11004,12 +11028,6 @@
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
     },
-    "https://simonwillison.net/2026/Nov/16/llm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794898901,
-      "link": "https://simonwillison.net/2026/Nov/16/llm/",
-      "title": "llm 0.37.3"
-    },
     "https://simonwillison.net/2026/Nov/17/datasette-lite/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1794947706,
@@ -11021,12 +11039,6 @@
       "first_seen": 1794983138,
       "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
       "title": "External sandboxes for coding agents"
-    },
-    "https://simonwillison.net/2026/Nov/17/go-proverbs/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794898901,
-      "link": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-      "title": "Quoting Go Proverbs"
     },
     "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
