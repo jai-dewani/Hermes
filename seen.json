@@ -6546,12 +6546,6 @@
       "link": "https://www.meziantou.net/rotating-skewing-and-filtering-images.htm?utm_medium=social&utm_source=syndication",
       "title": "Rotating, skewing, and filtering images"
     },
-    "5fc58373-f267-4a03-bf95-78f837a458e0": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1794865474,
-      "link": "https://www.meziantou.net/analyzing-a-dotnet-crash-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Analyzing a .NET crash dump with an AI agent"
-    },
     "659b61bb-f756-4415-aaa1-eb90d6dec6d7": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1795286953,
@@ -7668,12 +7662,6 @@
       "link": "http://brooker.co.za/blog/2026/10/23/animations.html",
       "title": "Animations for System Builders: Metastability and Lost Writes"
     },
-    "http://brooker.co.za/blog/2026/11/16/understanding": {
-      "blog_name": "Marc Brooker (AWS/Systems)",
-      "first_seen": 1794865474,
-      "link": "http://brooker.co.za/blog/2026/11/16/understanding.html",
-      "title": "What does it mean to understand what we built?"
-    },
     "http://brooker.co.za/blog/2026/11/18/workload-mix": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1795032464,
@@ -7998,12 +7986,6 @@
       "link": "https://bradfrost.com/blog/post/fm-1st-groove/",
       "title": "FM-1st Groove"
     },
-    "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1794865474,
-      "link": "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/",
-      "title": "Foundations matter more than ever"
-    },
     "https://bradfrost.com/blog/post/laser-storm/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1796587174,
@@ -8069,6 +8051,12 @@
       "first_seen": 1797052992,
       "link": "https://bradfrost.com/links/post/ben-callahan/",
       "title": "Ben Callahan"
+    },
+    "https://bradfrost.com/links/post/building-design-systems-for-an-agentic-future-honest-design-talks/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1797483611,
+      "link": "https://bradfrost.com/links/post/building-design-systems-for-an-agentic-future-honest-design-talks/",
+      "title": "Building design systems for an agentic future | Honest Design Talks"
     },
     "https://bradfrost.com/links/post/code-snack/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -10122,12 +10110,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
       "title": "Software correctness & supply chain security, with Sean Allen"
     },
-    "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794865474,
-      "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
-      "title": "Software engineering after code becomes cheap with Satya Nadella"
-    },
     "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1795932709,
@@ -10560,6 +10542,126 @@
       "link": "https://overreacted.io/writing-resilient-components/",
       "title": "Writing Resilient Components"
     },
+    "https://shrutikapoor.substack.com/p/ai-native-sdlc-what-are-skills-skills": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/ai-native-sdlc-what-are-skills-skills",
+      "title": "AI-Native SDLC, What are Skills?, Skills for Real Engineers"
+    },
+    "https://shrutikapoor.substack.com/p/authorization-spa-soak-testing-and": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/authorization-spa-soak-testing-and",
+      "title": "Top 5 This Week: Authorization in React, SPA Soak Testing and Next.JS 16.3 Release"
+    },
+    "https://shrutikapoor.substack.com/p/clean-architecture-in-react-npm-staged": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/clean-architecture-in-react-npm-staged",
+      "title": "Clean Architecture in React, npm Staged Publishing, and Fixing Your Streaming UI"
+    },
+    "https://shrutikapoor.substack.com/p/deep-dive-how-i-built-an-hourglass": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/deep-dive-how-i-built-an-hourglass",
+      "title": "Deep Dive: How I Built an Hourglass Timer with GSAP (No CSS Required)"
+    },
+    "https://shrutikapoor.substack.com/p/deep-dive-of-rsc-in-tanstack-start": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/deep-dive-of-rsc-in-tanstack-start",
+      "title": "TanStack Start RSC, the @antv npm worm, and Mark Erikson's agent workflow"
+    },
+    "https://shrutikapoor.substack.com/p/deep-dive-on-react-performance-tracks": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/deep-dive-on-react-performance-tracks",
+      "title": "Deep Dive on React Performance Tracks + TanStack's migration away from RSC"
+    },
+    "https://shrutikapoor.substack.com/p/every-tanstack-project-ever-reducing": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/every-tanstack-project-ever-reducing",
+      "title": "The Entire TanStack Ecosystem in One App, and Instant Navigation in React"
+    },
+    "https://shrutikapoor.substack.com/p/fix-a-leaked-api-key-frontend-developer": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/fix-a-leaked-api-key-frontend-developer",
+      "title": "Fix a Leaked API Key, Frontend Developer Job Market Reality Check, Bun v1.4..."
+    },
+    "https://shrutikapoor.substack.com/p/gpt-6-astra-react-193-react-server": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/gpt-6-astra-react-193-react-server",
+      "title": "GPT 6 Astra, React 19.3, React Server Functions"
+    },
+    "https://shrutikapoor.substack.com/p/jev-deep-dive-personal-news": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/jev-deep-dive-personal-news",
+      "title": "Jev Deep Dive + Personal News \u2665\ufe0f"
+    },
+    "https://shrutikapoor.substack.com/p/lovable-migration-to-start-remix": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/lovable-migration-to-start-remix",
+      "title": "Lovable Migration to Start, Remix 3 RC, TypeScript Interview Questions"
+    },
+    "https://shrutikapoor.substack.com/p/my-claude-code-setup-after-a-year": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/my-claude-code-setup-after-a-year",
+      "title": "Deep Dive: Claude Code Best Practices You Should Be Using"
+    },
+    "https://shrutikapoor.substack.com/p/nodejs-security-release-php2shell": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/nodejs-security-release-php2shell",
+      "title": "NodeJS Security Release, PHP2Shell Critical Vulnerabilites, Railway Security Incident"
+    },
+    "https://shrutikapoor.substack.com/p/react-query-prefetching-build-more": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/react-query-prefetching-build-more",
+      "title": "React Query Prefetching, Build More Accessible Websites, Working of Chrome Dino Game"
+    },
+    "https://shrutikapoor.substack.com/p/secure-you-npm-packages-github-stacked": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/secure-you-npm-packages-github-stacked",
+      "title": "Secure your npm packages, GitHub Stacked PRs, TanStack Table V9"
+    },
+    "https://shrutikapoor.substack.com/p/session-tokens-vs-jwts-deep-dive": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/session-tokens-vs-jwts-deep-dive",
+      "title": "How Auth Works, React Compiler in Rust, and Vetting npm Packages"
+    },
+    "https://shrutikapoor.substack.com/p/tanstack-redact-db-ai-and-typescript": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/tanstack-redact-db-ai-and-typescript",
+      "title": "TanStack Redact + DB + AI and TypeScript 7.1 Beta"
+    },
+    "https://shrutikapoor.substack.com/p/tanstack-start-10-is-stable-opencode": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/tanstack-start-10-is-stable-opencode",
+      "title": "TanStack Start 1.0 is Stable, OpenCode 2.0, Debugging Suspense with new Dev Tools"
+    },
+    "https://shrutikapoor.substack.com/p/video-streaming-architecture-git": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/video-streaming-architecture-git",
+      "title": "Video Streaming Architecture, Git Worktrees, and Why One Team Ditched React for HTML"
+    },
+    "https://shrutikapoor.substack.com/p/why-your-lcp-score-is-terrible-plus": {
+      "blog_name": "Shruti Kapoor (Frontend/AI)",
+      "first_seen": 1797483611,
+      "link": "https://shrutikapoor.substack.com/p/why-your-lcp-score-is-terrible-plus",
+      "title": "Why Your LCP Score Is Terrible plus Is React Still Worth It?"
+    },
     "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796206848,
@@ -10716,11 +10818,29 @@
       "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
       "title": "Ask HN: How do I stop getting dumber"
     },
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797483611,
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)"
+    },
     "https://simonwillison.net/2026/Dec/16/datasette/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1797399621,
       "link": "https://simonwillison.net/2026/Dec/16/datasette/",
       "title": "datasette 1.0a49"
+    },
+    "https://simonwillison.net/2026/Dec/16/sighting-420517649/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797483611,
+      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "title": "California Brown Pelican"
+    },
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797483611,
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "title": "xkcd 3338: Internet Friends"
     },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
