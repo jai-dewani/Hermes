@@ -4398,6 +4398,12 @@
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
       "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)"
     },
+    "/blog/release/v27.0.0-alpha.0.1.1?1794904867602": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797614946,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
+      "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)"
+    },
     "/blog/release/v27.0.0-alpha.0.2.0?1795689016201": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1795727062,
@@ -7986,6 +7992,12 @@
       "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026"
     },
+    "https://azure.microsoft.com/en-us/blog/?p=55735": {
+      "blog_name": "Microsoft Azure Blog",
+      "first_seen": 1797614946,
+      "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale"
+    },
     "https://azure.microsoft.com/en-us/blog/?p=55747": {
       "blog_name": "Microsoft Azure Blog",
       "first_seen": 1797218840,
@@ -7997,6 +8009,12 @@
       "first_seen": 1797399621,
       "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
       "title": "The path from AI spend to AI value runs through your infrastructure"
+    },
+    "https://azure.microsoft.com/en-us/blog/?p=55829": {
+      "blog_name": "Microsoft Azure Blog",
+      "first_seen": 1797614946,
+      "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "title": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer"
     },
     "https://bradfrost.com/blog/post/fm-1st-groove/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8922,12 +8940,6 @@
       "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/",
       "title": ".NET and .NET Framework November 2026 servicing updates"
     },
-    "https://devblogs.microsoft.com/dotnet/?p=61260": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1794983138,
-      "link": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
-      "title": "Introducing staged publishing on NuGet.org"
-    },
     "https://devblogs.microsoft.com/dotnet/?p=61276": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1795476754,
@@ -9564,6 +9576,12 @@
       "link": "https://heydonworks.com/article/the-dd-element/",
       "title": "The dd element"
     },
+    "https://heydonworks.com/article/the-del-element/": {
+      "blog_name": "Heydon Pickering (Inclusive Design)",
+      "first_seen": 1797614946,
+      "link": "https://heydonworks.com/article/the-del-element/",
+      "title": "The del element"
+    },
     "https://heydonworks.com/article/the-flexbox-holy-albatross-reincarnated/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1797454329,
@@ -9846,6 +9864,12 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/",
       "title": "C# Cheat Sheet: Modern Syntax Reference with Examples"
     },
+    "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797614946,
+      "link": "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/",
+      "title": "C# try/catch: Exception Handling in C# with Examples"
+    },
     "https://khalidabuhakmeh.com/posts/csharp-generics-explained/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795557715,
@@ -9887,6 +9911,12 @@
       "first_seen": 1796771721,
       "link": "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/",
       "title": "Fix: Antiforgery Token Was Not Provided in ASP.NET Core"
+    },
+    "https://khalidabuhakmeh.com/posts/fix-netsdk1045-current-dotnet-sdk-does-not-support-targeting/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797614946,
+      "link": "https://khalidabuhakmeh.com/posts/fix-netsdk1045-current-dotnet-sdk-does-not-support-targeting/",
+      "title": "Fix NETSDK1045: The Current .NET SDK Does Not Support Targeting"
     },
     "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10109,6 +10139,12 @@
       "first_seen": 1796452610,
       "link": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
       "title": "How software engineering is changing: a tale of two eras"
+    },
+    "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797614946,
+      "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+      "title": "Inference engineering for software engineers"
     },
     "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
       "blog_name": "The Pragmatic Engineer",
@@ -10902,6 +10938,18 @@
       "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "title": "Quoting Gilad Edelman"
     },
+    "https://simonwillison.net/2026/Dec/18/hang-xu/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797614946,
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "title": "Quoting Hang Xu"
+    },
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797614946,
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "title": "llm-openai-via-codex 0.1a1"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -11063,18 +11111,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794983138,
-      "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-      "title": "External sandboxes for coding agents"
-    },
-    "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794983138,
-      "link": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-      "title": "GPT\u20116.2 Astra and GPT\u20116.2 Sol"
     },
     "https://simonwillison.net/2026/Nov/18/daniel-stenberg/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11657,12 +11693,6 @@
       "first_seen": 1797399621,
       "link": "https://tkdodo.eu/blog/refs-events-and-escape-hatches",
       "title": "Refs, Events and Escape Hatches"
-    },
-    "https://tkdodo.eu/blog/reliable-query-prefetching-with-tanstack-router": {
-      "blog_name": "Dominik Dorfmeister (TkDodo)",
-      "first_seen": 1794983138,
-      "link": "https://tkdodo.eu/blog/reliable-query-prefetching-with-tanstack-router",
-      "title": "Reliable Query Prefetching with TanStack Router"
     },
     "https://tkdodo.eu/blog/road-to-refactoring": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
