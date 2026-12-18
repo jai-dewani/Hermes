@@ -4308,6 +4308,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.15.0",
       "title": "Node.js 26.15.0 (LTS)"
     },
+    "/blog/release/v26.15.1?1797520729512": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797567954,
+      "link": "https://nodejs.org/en/blog/release/v26.15.1",
+      "title": "Node.js 26.15.1 (LTS)"
+    },
     "/blog/release/v26.2.0?1779282208511": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1797399621,
@@ -4374,6 +4380,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.8.2",
       "title": "Node.js 26.8.2 (Current)"
     },
+    "/blog/release/v26.9.0?1789582662027": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797567954,
+      "link": "https://nodejs.org/en/blog/release/v26.9.0",
+      "title": "Node.js 26.9.0 (Current)"
+    },
     "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1795982646,
@@ -4386,12 +4398,6 @@
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
       "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)"
     },
-    "/blog/release/v27.0.0-alpha.0.1.1?1794904867602": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1794947706,
-      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
-      "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)"
-    },
     "/blog/release/v27.0.0-alpha.0.2.0?1795689016201": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1795727062,
@@ -4403,6 +4409,12 @@
       "first_seen": 1796870095,
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
       "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)"
+    },
+    "/blog/release/v27.0.0-alpha.0.4.0?1797528577550": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797567954,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+      "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)"
     },
     "/blog/release/v4.0.0": {
       "blog_name": "Node.js Blog (Official)",
@@ -5688,6 +5700,12 @@
       "link": "https://nodejs.org/en/blog/vulnerability/december-2025-security-releases",
       "title": "Tuesday, January 13, 2026 Security Releases"
     },
+    "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1797567954,
+      "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse"
+    },
     "/blog/vulnerability/december-2026-security-releases?1796212800000": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796308881,
@@ -6593,12 +6611,6 @@
       "first_seen": 1797327665,
       "link": "https://www.meziantou.net/exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm?utm_medium=social&utm_source=syndication",
       "title": "Testing ASP.NET Core and Blazor apps in a headless browser written in .NET"
-    },
-    "a53b29df-2698-48b1-87f2-35ef3b28fb2c": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1794947706,
-      "link": "https://www.meziantou.net/finding-a-deadlock-in-a-dotnet-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Finding a deadlock in a .NET dump with an AI agent"
     },
     "bcfc6ee5-d20e-48a9-a8ea-7045c912f555": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
@@ -9834,12 +9846,6 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/",
       "title": "C# Cheat Sheet: Modern Syntax Reference with Examples"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1794947706,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/",
-      "title": "C# try/catch: Exception Handling in C# with Examples"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-generics-explained/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795557715,
@@ -10104,12 +10110,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
       "title": "How software engineering is changing: a tale of two eras"
     },
-    "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1794947706,
-      "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
-      "title": "Inference engineering for software engineers"
-    },
     "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1796206848,
@@ -10193,6 +10193,12 @@
       "first_seen": 1797218840,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
       "title": "The Pulse: What can we learn from the Railway hack?"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797567954,
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?"
     },
     "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering": {
       "blog_name": "The Pragmatic Engineer",
@@ -10866,6 +10872,36 @@
       "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
       "title": "xkcd 3338: Internet Friends"
     },
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797567954,
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "title": "datasette-enrichments-re2 0.2a0"
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-paper/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797567954,
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+    },
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797567954,
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "title": "UK mountains in the Grand Canyon"
+    },
+    "https://simonwillison.net/2026/Dec/17/re2-pyodide/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797567954,
+      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "title": "re2-pyodide v1.1.20261208"
+    },
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797567954,
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "title": "Quoting Gilad Edelman"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -11027,12 +11063,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/17/datasette-lite/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1794947706,
-      "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide"
     },
     "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
