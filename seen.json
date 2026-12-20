@@ -6570,12 +6570,6 @@
       "link": "https://www.meziantou.net/finding-a-leak-rooted-by-an-event-handler-or-a-timer-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Finding a leak rooted by an event handler or a timer with an AI agent"
     },
-    "729fc76f-53c1-46bd-b518-3d4d827a0f87": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795118888,
-      "link": "https://www.meziantou.net/diagnosing-thread-pool-starvation-from-a-dotnet-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Diagnosing thread pool starvation from a .NET dump with an AI agent"
-    },
     "7ca3702a-fb6f-4545-aa20-1037d75efb9f": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796693409,
@@ -8112,12 +8106,6 @@
       "link": "https://bradfrost.com/links/post/just-you-wait-by-chris-shiflett/",
       "title": "Just You Wait, by Chris Shiflett"
     },
-    "https://bradfrost.com/links/post/manuela-costa-design-systems-ai/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1795118888,
-      "link": "https://bradfrost.com/links/post/manuela-costa-design-systems-ai/",
-      "title": "Manuela Costa \u00b7 Design Systems & AI"
-    },
     "https://bradfrost.com/links/post/periodic-table-of-html-elements/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1795241026,
@@ -8207,6 +8195,12 @@
       "first_seen": 1797399621,
       "link": "https://danluu.com/ballmer/",
       "title": "Steve Ballmer was an underrated CEO"
+    },
+    "https://danluu.com/benchpocalypse/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1797739270,
+      "link": "https://danluu.com/benchpocalypse/",
+      "title": "The benchmarkpocalypse"
     },
     "https://danluu.com/bimodal-compensation/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -10200,12 +10194,6 @@
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-do-we-need-to-rethink-software",
       "title": "The Pulse: Time to rethink software security because of AI?"
     },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1795118888,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-      "title": "The Pulse: Is Amazon\u2019s writing culture collapsing because of AI?"
-    },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1796389840,
@@ -10337,6 +10325,12 @@
       "first_seen": 1797399621,
       "link": "https://overreacted.io/how-does-the-development-mode-work/",
       "title": "How Does the Development Mode Work?"
+    },
+    "https://overreacted.io/how-i-vibed-a-proof-of-conways-conjecture/": {
+      "blog_name": "Dan Abramov (Overreacted)",
+      "first_seen": 1797739270,
+      "link": "https://overreacted.io/how-i-vibed-a-proof-of-conways-conjecture/",
+      "title": "How I Vibed a Proof of Conway\u2019s Conjecture"
     },
     "https://overreacted.io/how-imports-work-in-rsc/": {
       "blog_name": "Dan Abramov (Overreacted)",
@@ -10962,6 +10956,18 @@
       "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
     },
+    "https://simonwillison.net/2026/Dec/19/datasette-io/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797739270,
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+    },
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797739270,
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Quoting Maciej Ceg\u0142owski"
+    },
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796308881,
@@ -11123,12 +11129,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/18/llm-gemini/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795118888,
-      "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "title": "llm-gemini 0.38"
     },
     "https://simonwillison.net/2026/Nov/19/postgresql-19/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
