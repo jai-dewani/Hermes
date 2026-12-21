@@ -6642,12 +6642,6 @@
       "link": "https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium=social&utm_source=syndication",
       "title": "Generating QR codes and barcodes in .NET"
     },
-    "db5b973e-15f2-48ad-a092-8d6e6fd4947b": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795203825,
-      "link": "https://www.meziantou.net/finding-a-memory-leak-in-a-dotnet-dump-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Finding a memory leak in a .NET dump with an AI agent"
-    },
     "e45ef790-0db4-4f08-8291-13dc0f395402": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1795557715,
@@ -7769,6 +7763,12 @@
       "first_seen": 1797399621,
       "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
       "title": "Why I joined OpenAI"
+    },
+    "https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/": {
+      "blog_name": "Andrew Lock (.NET)",
+      "first_seen": 1797827627,
+      "link": "https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/",
+      "title": "An introduction to Compact Binary Object Representation (CBOR) in .NET"
     },
     "https://andrewlock.net/configuring-contextual-options-with-microsoft-extensions-options-contextual/": {
       "blog_name": "Andrew Lock (.NET)",
@@ -8928,12 +8928,6 @@
       "link": "https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/",
       "title": "Run local models in your .NET apps with Llama on Windows"
     },
-    "https://devblogs.microsoft.com/dotnet/?p=61288": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1795203825,
-      "link": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
-      "title": "AI is Changing the Cross-Platform Decision Matrix"
-    },
     "https://devblogs.microsoft.com/dotnet/?p=61302": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1795557715,
@@ -9870,12 +9864,6 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-read-excel-file/",
       "title": "Read an Excel File in C#: ExcelDataReader, ClosedXML, OpenXML"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-write-to-file/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1795203825,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-write-to-file/",
-      "title": "C# Write to File: WriteAllText, WriteAllLines, AppendAllText, and StreamWriter"
-    },
     "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1797218840,
@@ -9911,6 +9899,12 @@
       "first_seen": 1795763836,
       "link": "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/",
       "title": "How to Loop Through a List in C#: Every Way, Benchmarked"
+    },
+    "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797827627,
+      "link": "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/",
+      "title": "Localize Minimal API Validation Messages in .NET 11"
     },
     "https://khalidabuhakmeh.com/posts/play-sounds-from-a-single-file-csharp-app/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10007,6 +10001,12 @@
       "first_seen": 1795848597,
       "link": "https://blog.angular.dev/styling-mastery-and-declarative-form-submissions-743bb9bd0b0e?source=rss----447683c3d9a3---4",
       "title": "Styling Mastery and Declarative Form Submissions"
+    },
+    "https://medium.com/p/7d69d0d07a69": {
+      "blog_name": "Angular Blog (Official)",
+      "first_seen": 1797827627,
+      "link": "https://blog.angular.dev/the-momentum-across-the-global-angular-ecosystem-never-slows-down-7d69d0d07a69?source=rss----447683c3d9a3---4",
+      "title": "The momentum across the global Angular ecosystem never slows down!"
     },
     "https://medium.com/p/826bc54ae3a9": {
       "blog_name": "Angular Blog (Official)",
@@ -10217,12 +10217,6 @@
       "first_seen": 1796771721,
       "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
       "title": "What\u2019s a \u201csoftware factory\u201d anyway?"
-    },
-    "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1795203825,
-      "link": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
-      "title": "What\u2019s the ROI of software engineers\u2019 spending on AI?"
     },
     "https://overreacted.io/a-chain-reaction/": {
       "blog_name": "Dan Abramov (Overreacted)",
@@ -10974,6 +10968,12 @@
       "link": "https://simonwillison.net/2026/Dec/2/datasette/",
       "title": "datasette 1.0a47"
     },
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1797827627,
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)"
+    },
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796389840,
@@ -11124,23 +11124,11 @@
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
     },
-    "https://simonwillison.net/2026/Nov/20/levent-alpoge/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795203825,
-      "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "title": "Quoting Levent Alp\u00f6ge"
-    },
     "https://simonwillison.net/2026/Nov/20/llm-gemini/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1795325984,
       "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
       "title": "llm-gemini 0.38.1"
-    },
-    "https://simonwillison.net/2026/Nov/20/ravi-vakil/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795203825,
-      "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "title": "Quoting Ravi Vakil"
     },
     "https://simonwillison.net/2026/Nov/21/muru/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
@@ -11411,12 +11399,6 @@
       "first_seen": 1797399621,
       "link": "https://tkdodo.eu/blog/creating-query-abstractions",
       "title": "Creating Query Abstractions"
-    },
-    "https://tkdodo.eu/blog/dead-code-shouldnt-exist": {
-      "blog_name": "Dominik Dorfmeister (TkDodo)",
-      "first_seen": 1795203825,
-      "link": "https://tkdodo.eu/blog/dead-code-shouldnt-exist",
-      "title": "Dead Code Shouldn't Exist"
     },
     "https://tkdodo.eu/blog/deriving-client-state-from-server-state": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
