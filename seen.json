@@ -7986,6 +7986,12 @@
       "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
       "title": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer"
     },
+    "https://azure.microsoft.com/en-us/blog/?p=55905": {
+      "blog_name": "Microsoft Azure Blog",
+      "first_seen": 1797965633,
+      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust"
+    },
     "https://azure.microsoft.com/en-us/blog/?p=55923": {
       "blog_name": "Microsoft Azure Blog",
       "first_seen": 1797698391,
@@ -9576,6 +9582,12 @@
       "link": "https://heydonworks.com/article/the-del-element/",
       "title": "The del element"
     },
+    "https://heydonworks.com/article/the-details-element/": {
+      "blog_name": "Heydon Pickering (Inclusive Design)",
+      "first_seen": 1797965633,
+      "link": "https://heydonworks.com/article/the-details-element/",
+      "title": "The details element"
+    },
     "https://heydonworks.com/article/the-flexbox-holy-albatross-reincarnated/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1797454329,
@@ -9906,6 +9918,12 @@
       "link": "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/",
       "title": "Fix: Antiforgery Token Was Not Provided in ASP.NET Core"
     },
+    "https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1797965633,
+      "link": "https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/",
+      "title": "Fix CS0618: 'Member' Is Obsolete in C# After a .NET Upgrade"
+    },
     "https://khalidabuhakmeh.com/posts/fix-netsdk1045-current-dotnet-sdk-does-not-support-targeting/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1797614946,
@@ -10109,6 +10127,12 @@
       "first_seen": 1797454329,
       "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones"
+    },
+    "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1797965633,
+      "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)"
     },
     "https://newsletter.pragmaticengineer.com/p/exact-deepdive": {
       "blog_name": "The Pragmatic Engineer",
