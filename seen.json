@@ -4254,12 +4254,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.1.0",
       "title": "Node.js 26.1.0 (Current)"
     },
-    "/blog/release/v26.10.0?1790067829095": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795374672,
-      "link": "https://nodejs.org/en/blog/release/v26.10.0",
-      "title": "Node.js 26.10.0 (Current)"
-    },
     "/blog/release/v26.11.0?1791384309757": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796693409,
@@ -6582,12 +6576,6 @@
       "link": "https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm?utm_medium=social&utm_source=syndication",
       "title": "Rendering HTML to images and PDF with a headless browser written in .NET"
     },
-    "92b20012-b7fe-400e-9d3d-0f3108b1aad8": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795374672,
-      "link": "https://www.meziantou.net/debugging-a-running-dotnet-application-with-windbg-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Debugging a running .NET application with WinDbg and an AI agent"
-    },
     "95af8c51-72ce-4da2-ae46-5d6aa5c499f5": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796771721,
@@ -7835,12 +7823,6 @@
       "first_seen": 1796308881,
       "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/",
       "title": "The pain of serializing unions and closed class hierarchies with System.Text.Json: Exploring the .NET 11 preview - Part 7"
-    },
-    "https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/": {
-      "blog_name": "Andrew Lock (.NET)",
-      "first_seen": 1795374672,
-      "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/",
-      "title": "Experimental support for Device Bound Session Credentials (DBSC) in ASP.NET Core: Exploring the .NET 11 preview - Part 8"
     },
     "https://andrewlock.net/finding-the-total-number-of-processors-on-a-machine-with-dotnet/": {
       "blog_name": "Andrew Lock (.NET)",
@@ -11027,6 +11009,36 @@
       "first_seen": 1797886414,
       "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
       "title": "Datasette Files (Datasette Advent Day 21)"
+    },
+    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798002713,
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "title": "Fetching and streaming user-provided URLs with safehttpx"
+    },
+    "https://simonwillison.net/2026/Dec/22/asgi-gzip/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798002713,
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "title": "asgi-gzip 0.4"
+    },
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798002713,
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "title": "datasette-export-database 0.3a3"
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798002713,
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "title": "llm-anthropic 0.32"
+    },
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798002713,
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)"
     },
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
