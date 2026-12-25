@@ -3786,6 +3786,12 @@
       "link": "https://nodejs.org/en/blog/release/v22.23.2",
       "title": "Node.js 22.23.2 (LTS)"
     },
+    "/blog/release/v22.23.3?1790187760940": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1798174810,
+      "link": "https://nodejs.org/en/blog/release/v22.23.3",
+      "title": "Node.js 22.23.3 (LTS)"
+    },
     "/blog/release/v22.23.4?1792579152420": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1797918824,
@@ -6630,12 +6636,6 @@
       "link": "https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm?utm_medium=social&utm_source=syndication",
       "title": "Generating QR codes and barcodes in .NET"
     },
-    "e45ef790-0db4-4f08-8291-13dc0f395402": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795557715,
-      "link": "https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Following a slow request across services with Aspire and an AI agent"
-    },
     "e474fd2b-e8fd-4fe8-b47f-293c5a7e104d": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796966964,
@@ -7842,12 +7842,6 @@
       "link": "https://andrewlock.net/finding-the-total-number-of-processors-on-a-machine-with-dotnet/",
       "title": "Finding the total number of processors on a machine with .NET"
     },
-    "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/": {
-      "blog_name": "Andrew Lock (.NET)",
-      "first_seen": 1795557715,
-      "link": "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/",
-      "title": "Invariant culture string interpolation with [InterpolatedStringHandler]"
-    },
     "https://andrewlock.net/new-features-in-git-2-54-easier-rebasing-hooks-and-statistcs/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1797399621,
@@ -8010,17 +8004,17 @@
       "link": "https://bradfrost.com/blog/post/laser-storm/",
       "title": "Laser Storm"
     },
+    "https://bradfrost.com/blog/post/last-chance-to-get-our-courses-at-pre-release-prices/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1798174810,
+      "link": "https://bradfrost.com/blog/post/last-chance-to-get-our-courses-at-pre-release-prices/",
+      "title": "Last chance to get our courses at pre-release prices!"
+    },
     "https://bradfrost.com/blog/post/making-better-products-with-design-systems/": {
       "blog_name": "Brad Frost (Design Systems)",
       "first_seen": 1797918824,
       "link": "https://bradfrost.com/blog/post/making-better-products-with-design-systems/",
       "title": "Putting AI & Design Systems to work"
-    },
-    "https://bradfrost.com/blog/post/navigating-this-moment-together/": {
-      "blog_name": "Brad Frost (Design Systems)",
-      "first_seen": 1795557715,
-      "link": "https://bradfrost.com/blog/post/navigating-this-moment-together/",
-      "title": "Community matters more than ever"
     },
     "https://bradfrost.com/blog/post/our-ai-design-systems-course-is-complete/": {
       "blog_name": "Brad Frost (Design Systems)",
@@ -8927,12 +8921,6 @@
       "first_seen": 1797886414,
       "link": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
       "title": "AI is Changing the Cross-Platform Decision Matrix"
-    },
-    "https://devblogs.microsoft.com/dotnet/?p=61302": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1795557715,
-      "link": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
-      "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET"
     },
     "https://devblogs.microsoft.com/dotnet/?p=61359": {
       "blog_name": ".NET Blog (Microsoft)",
@@ -9864,12 +9852,6 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/",
       "title": "C# try/catch: Exception Handling in C# with Examples"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-generics-explained/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1795557715,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-generics-explained/",
-      "title": "C# Generics: A Practical Guide to Generic Classes, Methods, and Constraints"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1795812520,
@@ -10187,12 +10169,6 @@
       "first_seen": 1797698391,
       "link": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
       "title": "Software factories and code reviews with Harjot Gill"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1795557715,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-      "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026": {
       "blog_name": "The Pragmatic Engineer",
@@ -11064,6 +11040,12 @@
       "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "title": "Datasette Edit (Datasette Advent Day 23)"
     },
+    "https://simonwillison.net/2026/Dec/24/dbshare-town/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798174810,
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)"
+    },
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796389840,
@@ -11225,12 +11207,6 @@
       "first_seen": 1796206848,
       "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
       "title": "llm-glm 0.1"
-    },
-    "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795557715,
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery"
     },
     "https://simonwillison.net/2026/Nov/24/datasette-charts-2/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
