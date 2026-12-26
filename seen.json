@@ -6612,12 +6612,6 @@
       "link": "https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
       "title": "Running tests on a Windows machine over SSH with an AI agent"
     },
-    "c6bfe177-799b-4782-8037-3f9f549f658c": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795641375,
-      "link": "https://www.meziantou.net/diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Diagnosing latency under load from Aspire metrics with an AI agent"
-    },
     "cb385207-db2d-41c6-a41c-7e7552cac86a": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796308881,
@@ -7836,6 +7830,12 @@
       "link": "https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/",
       "title": "Experimental support for Device Bound Session Credentials (DBSC) in ASP.NET Core: Exploring the .NET 11 preview - Part 8"
     },
+    "https://andrewlock.net/finding-the-total-number-of-processors-on-a-machine-with-dotnet/": {
+      "blog_name": "Andrew Lock (.NET)",
+      "first_seen": 1798261135,
+      "link": "https://andrewlock.net/finding-the-total-number-of-processors-on-a-machine-with-dotnet/",
+      "title": "Finding the total number of processors on a machine with .NET"
+    },
     "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1798223249,
@@ -8147,6 +8147,12 @@
       "first_seen": 1797399621,
       "link": "https://danluu.com/algorithms-interviews/",
       "title": "Algorithms interviews: theory vs. practice"
+    },
+    "https://danluu.com/ambitious/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1798261135,
+      "link": "https://danluu.com/ambitious/",
+      "title": "\u201cWe should be more ambitious with the software we build\u201d"
     },
     "https://danluu.com/android-updates/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -8615,6 +8621,12 @@
       "first_seen": 1797399621,
       "link": "https://danluu.com/new-cpu-features/",
       "title": "What's new in CPUs since the 80s?"
+    },
+    "https://danluu.com/no-slow/": {
+      "blog_name": "Dan Luu (Hardware/Systems)",
+      "first_seen": 1798261135,
+      "link": "https://danluu.com/no-slow/",
+      "title": "There's no reason for software to be slow anymore"
     },
     "https://danluu.com/nothing-works/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -9203,12 +9215,6 @@
       "first_seen": 1797454329,
       "link": "https://heydonworks.com/article/html-is-broken/",
       "title": "HTML Is Broken"
-    },
-    "https://heydonworks.com/article/hybrid-props-for-custom-elements/": {
-      "blog_name": "Heydon Pickering (Inclusive Design)",
-      "first_seen": 1795641375,
-      "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/",
-      "title": "Hybrid Props For Custom Elements"
     },
     "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
@@ -9948,6 +9954,12 @@
       "link": "https://khalidabuhakmeh.com/posts/ship-agent-skills-in-a-nuget-package/",
       "title": "Ship Agent Skills and a Spectre.Console Card in a NuGet Package"
     },
+    "https://khalidabuhakmeh.com/posts/singleton-vs-scoped-vs-transient-aspnet-core/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798261135,
+      "link": "https://khalidabuhakmeh.com/posts/singleton-vs-scoped-vs-transient-aspnet-core/",
+      "title": "Singleton vs Scoped vs Transient in ASP.NET Core Explained"
+    },
     "https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796452610,
@@ -9977,6 +9989,12 @@
       "first_seen": 1796308881,
       "link": "https://blog.angular.dev/customizing-angular-aria-tabs-quickly-with-google-antigravity-cli-39ff8e0271a4?source=rss----447683c3d9a3---4",
       "title": "Customizing Angular Aria Tabs Quickly with Google Antigravity CLI"
+    },
+    "https://medium.com/p/4f1ab881b7a9": {
+      "blog_name": "Nathan Curtis (Design Systems)",
+      "first_seen": 1798261135,
+      "link": "https://medium.com/@nathanacurtis/what-component-specs-leave-behind-4f1ab881b7a9?source=rss-799c7c7840a------2",
+      "title": "What Component Specs Leave Behind"
     },
     "https://medium.com/p/4f96634b0ae3": {
       "blog_name": "Angular Blog (Official)",
@@ -10020,12 +10038,6 @@
       "link": "https://blog.angular.dev/the-momentum-across-the-global-angular-ecosystem-never-slows-down-7d69d0d07a69?source=rss----447683c3d9a3---4",
       "title": "The momentum across the global Angular ecosystem never slows down!"
     },
-    "https://medium.com/p/826bc54ae3a9": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1795641375,
-      "link": "https://blog.angular.dev/architecting-the-modern-web-debounce-apis-rendering-strategies-and-automated-ai-setup-826bc54ae3a9?source=rss----447683c3d9a3---4",
-      "title": "Architecting the Modern Web: Debounce APIs, Rendering Strategies, and Automated AI Setup! \u26a1"
-    },
     "https://medium.com/p/854ca0815e7d": {
       "blog_name": "Nathan Curtis (Design Systems)",
       "first_seen": 1797399621,
@@ -10037,12 +10049,6 @@
       "first_seen": 1797399621,
       "link": "https://medium.com/@NetanelBasal/reconnaitre-un-cheval-en-bonne-sant%C3%A9-95cec5875798?source=rss-8d37f2c358a8------2",
       "title": "reconnaitre un cheval en bonne sant\u00e9\u00a0!"
-    },
-    "https://medium.com/p/9619a35e2b0a": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1795641375,
-      "link": "https://blog.angular.dev/an-update-on-angulars-typescript-7-powered-compiler-9619a35e2b0a?source=rss----447683c3d9a3---4",
-      "title": "An update on Angular\u2019s TypeScript 7-powered Compiler"
     },
     "https://medium.com/p/a9d6185318c2": {
       "blog_name": "Nathan Curtis (Design Systems)",
@@ -10061,6 +10067,12 @@
       "first_seen": 1796626326,
       "link": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
       "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture \u26a1"
+    },
+    "https://medium.com/p/e82b28d33423": {
+      "blog_name": "Nathan Curtis (Design Systems)",
+      "first_seen": 1798261135,
+      "link": "https://medium.com/@nathanacurtis/design-system-conventions-in-figma-e82b28d33423?source=rss-799c7c7840a------2",
+      "title": "Design System Conventions in Figma"
     },
     "https://medium.com/p/f53698c2d745": {
       "blog_name": "Nathan Curtis (Design Systems)",
@@ -10103,12 +10115,6 @@
       "first_seen": 1797399621,
       "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
       "title": "One dev, a new language, three months: the story of Exact"
-    },
-    "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1795641375,
-      "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-      "title": "How Anthropic builds software in 2026 with Katelyn Lesse"
     },
     "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": {
       "blog_name": "The Pragmatic Engineer",
