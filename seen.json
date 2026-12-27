@@ -4062,6 +4062,12 @@
       "link": "https://nodejs.org/en/blog/release/v24.2.0",
       "title": "Node.js 24.2.0 (Current)"
     },
+    "/blog/release/v24.20.0?1787754582505": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1798346877,
+      "link": "https://nodejs.org/en/blog/release/v24.20.0",
+      "title": "Node.js 24.20.0 (LTS)"
+    },
     "/blog/release/v24.21.0?1788954920945": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796966964,
@@ -4356,11 +4362,11 @@
       "link": "https://nodejs.org/en/blog/release/v26.7.0",
       "title": "Node.js 26.7.0 (Current)"
     },
-    "/blog/release/v26.8.1?1787782296332": {
+    "/blog/release/v26.8.0?1787754588258": {
       "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795727062,
-      "link": "https://nodejs.org/en/blog/release/v26.8.1",
-      "title": "Node.js 26.8.1 (Current)"
+      "first_seen": 1798346877,
+      "link": "https://nodejs.org/en/blog/release/v26.8.0",
+      "title": "Node.js 26.8.0 (Current)"
     },
     "/blog/release/v26.8.2?1788970157773": {
       "blog_name": "Node.js Blog (Official)",
@@ -4391,12 +4397,6 @@
       "first_seen": 1797614946,
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
       "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)"
-    },
-    "/blog/release/v27.0.0-alpha.0.2.0?1795689016201": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795727062,
-      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-      "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)"
     },
     "/blog/release/v27.0.0-alpha.0.3.0?1796860018349": {
       "blog_name": "Node.js Blog (Official)",
@@ -6606,12 +6606,6 @@
       "link": "https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_medium=social&utm_source=syndication",
       "title": "Drawing shapes and text on images"
     },
-    "d606afd1-cdc6-44c5-b2d4-60ca4b61d4b0": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795727062,
-      "link": "https://www.meziantou.net/adding-custom-opentelemetry-spans-so-an-ai-agent-can-see-inside-a-request.htm?utm_medium=social&utm_source=syndication",
-      "title": "Adding custom OpenTelemetry spans so an AI agent can see inside a request"
-    },
     "d77126ce-e1ab-4522-8561-563d0c0aa753": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796389840,
@@ -8093,6 +8087,12 @@
       "first_seen": 1797918824,
       "link": "https://bradfrost.com/links/post/periodic-table-of-html-elements/",
       "title": "Periodic Table of HTML Elements"
+    },
+    "https://bradfrost.com/links/post/psychoscr/": {
+      "blog_name": "Brad Frost (Design Systems)",
+      "first_seen": 1798346877,
+      "link": "https://bradfrost.com/links/post/psychoscr/",
+      "title": "\u2742 PSYCHOSCR\u16ba\u16ca\u16de"
     },
     "https://danluu.com/2choices-eviction/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -11243,18 +11243,6 @@
       "first_seen": 1796206848,
       "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
       "title": "llm-glm 0.1"
-    },
-    "https://simonwillison.net/2026/Nov/26/hn-50651685/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795727062,
-      "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features"
-    },
-    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795727062,
-      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "title": "Quoting Jack Despain Zhou"
     },
     "https://simonwillison.net/2026/Nov/27/datasette-charts/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
