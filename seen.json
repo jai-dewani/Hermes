@@ -4368,6 +4368,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.8.0",
       "title": "Node.js 26.8.0 (Current)"
     },
+    "/blog/release/v26.8.1?1787782296332": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1798393927,
+      "link": "https://nodejs.org/en/blog/release/v26.8.1",
+      "title": "Node.js 26.8.1 (Current)"
+    },
     "/blog/release/v26.8.2?1788970157773": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1796966964,
@@ -4397,6 +4403,12 @@
       "first_seen": 1797614946,
       "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
       "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)"
+    },
+    "/blog/release/v27.0.0-alpha.0.2.0?1795689016201": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1798393927,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
+      "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)"
     },
     "/blog/release/v27.0.0-alpha.0.3.0?1796860018349": {
       "blog_name": "Node.js Blog (Official)",
@@ -9906,12 +9918,6 @@
       "link": "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/",
       "title": "Generic C# Methods with Enum Constraints for .NET"
     },
-    "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1795763836,
-      "link": "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/",
-      "title": "How to Loop Through a List in C#: Every Way, Benchmarked"
-    },
     "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1797827627,
@@ -10085,12 +10091,6 @@
       "first_seen": 1797399621,
       "link": "https://medium.com/@nathanacurtis/component-contracts-and-schemas-f7c7a6651273?source=rss-799c7c7840a------2",
       "title": "Component Contracts and Schemas"
-    },
-    "https://newsletter.pragmaticengineer.com/p/ai-sre": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1795763836,
-      "link": "https://newsletter.pragmaticengineer.com/p/ai-sre",
-      "title": "AI SRE: what is it, how could it change on-call \u2013 and does it work?"
     },
     "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider": {
       "blog_name": "The Pragmatic Engineer",
@@ -11082,6 +11082,24 @@
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "title": "Quoting Sholto Douglas, Anthropic"
     },
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798393927,
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings"
+    },
+    "https://simonwillison.net/2026/Dec/27/git-repos-static/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798393927,
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Publishing Git repos with a static site generator"
+    },
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798393927,
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
+    },
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796389840,
@@ -11321,6 +11339,12 @@
       "first_seen": 1797399621,
       "link": "https://tkdodo.eu/blog/2025-in-review",
       "title": "2025 in Review"
+    },
+    "https://tkdodo.eu/blog/2026-in-review": {
+      "blog_name": "Dominik Dorfmeister (TkDodo)",
+      "first_seen": 1798393927,
+      "link": "https://tkdodo.eu/blog/2026-in-review",
+      "title": "2026 in Review"
     },
     "https://tkdodo.eu/blog/about-async-functions": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
