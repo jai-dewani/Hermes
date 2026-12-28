@@ -6606,12 +6606,6 @@
       "link": "https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_medium=social&utm_source=syndication",
       "title": "Image processing in .NET without native dependencies"
     },
-    "bf2a0065-0afd-4963-ba0a-ecbd6b69879e": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1795812520,
-      "link": "https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm?utm_medium=social&utm_source=syndication",
-      "title": "Running tests on a Windows machine over SSH with an AI agent"
-    },
     "cb385207-db2d-41c6-a41c-7e7552cac86a": {
       "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
       "first_seen": 1796308881,
@@ -9864,12 +9858,6 @@
       "link": "https://khalidabuhakmeh.com/posts/csharp-generics-explained/",
       "title": "C# Generics: Generic Classes, Methods, and Constraints"
     },
-    "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1795812520,
-      "link": "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/",
-      "title": "C# Nullable Reference Types and #nullable enable Explained"
-    },
     "https://khalidabuhakmeh.com/posts/csharp-read-excel-file/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1797327665,
@@ -9917,6 +9905,12 @@
       "first_seen": 1796308881,
       "link": "https://khalidabuhakmeh.com/posts/generic-csharp-methods-with-enum-constraints-for-dotnet/",
       "title": "Generic C# Methods with Enum Constraints for .NET"
+    },
+    "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798434878,
+      "link": "https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/",
+      "title": "How to Loop Through a List in C#: Every Way, Benchmarked"
     },
     "https://khalidabuhakmeh.com/posts/minimal-api-validation-localization/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
