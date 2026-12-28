@@ -4086,12 +4086,6 @@
       "link": "https://nodejs.org/en/blog/release/v24.22.1",
       "title": "Node.js 24.22.1 (LTS)"
     },
-    "/blog/release/v24.22.2?1793212814932": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795894813,
-      "link": "https://nodejs.org/en/blog/release/v24.22.2",
-      "title": "Node.js 24.22.2 (LTS)"
-    },
     "/blog/release/v24.22.3?1794415511877": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1797134487,
@@ -4283,12 +4277,6 @@
       "first_seen": 1797918824,
       "link": "https://nodejs.org/en/blog/release/v26.12.1",
       "title": "Node.js 26.12.1 (Current)"
-    },
-    "/blog/release/v26.13.0?1793206720303": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795848597,
-      "link": "https://nodejs.org/en/blog/release/v26.13.0",
-      "title": "Node.js 26.13.0 (LTS)"
     },
     "/blog/release/v26.13.1?1794415520703": {
       "blog_name": "Node.js Blog (Official)",
@@ -7620,12 +7608,6 @@
       "link": "http://brooker.co.za/blog/2026/07/29/lorenz-and-little.html",
       "title": "Lorenz and Little: How Much Does Your Tail Cost?"
     },
-    "http://brooker.co.za/blog/2026/09/28/engineering-system-one": {
-      "blog_name": "Marc Brooker (AWS/Systems)",
-      "first_seen": 1795894813,
-      "link": "http://brooker.co.za/blog/2026/09/28/engineering-system-one.html",
-      "title": "Small Decisions: Engineering a Leading Model"
-    },
     "http://brooker.co.za/blog/2026/10/04/encoders": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1796500816,
@@ -8201,12 +8183,6 @@
       "first_seen": 1797399621,
       "link": "https://danluu.com/boring-languages/",
       "title": "A defense of boring languages"
-    },
-    "https://danluu.com/brain-off/": {
-      "blog_name": "Dan Luu (Hardware/Systems)",
-      "first_seen": 1795894813,
-      "link": "https://danluu.com/brain-off/",
-      "title": "There's no point at which turning your brain off will work"
     },
     "https://danluu.com/branch-prediction/": {
       "blog_name": "Dan Luu (Hardware/Systems)",
@@ -9426,12 +9402,6 @@
       "link": "https://heydonworks.com/article/the-agreement/",
       "title": "The Agreement"
     },
-    "https://heydonworks.com/article/the-ai-art-paradox/": {
-      "blog_name": "Heydon Pickering (Inclusive Design)",
-      "first_seen": 1795848597,
-      "link": "https://heydonworks.com/article/the-ai-art-paradox/",
-      "title": "The AI Artist Paradox"
-    },
     "https://heydonworks.com/article/the-anchor-element/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1797454329,
@@ -9798,12 +9768,6 @@
       "link": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
       "title": "Some more things about Django I've been enjoying"
     },
-    "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/": {
-      "blog_name": "Julia Evans (Linux/OS)",
-      "first_seen": 1795848597,
-      "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
-      "title": "Replacing the old battery on rechargeable bike lights"
-    },
     "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796088142,
@@ -9857,6 +9821,12 @@
       "first_seen": 1798223249,
       "link": "https://khalidabuhakmeh.com/posts/csharp-generics-explained/",
       "title": "C# Generics: Generic Classes, Methods, and Constraints"
+    },
+    "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798495538,
+      "link": "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/",
+      "title": "C# Nullable Reference Types: #nullable enable & CS8618 Fix"
     },
     "https://khalidabuhakmeh.com/posts/csharp-read-excel-file/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10013,12 +9983,6 @@
       "first_seen": 1797399621,
       "link": "https://medium.com/@nathanacurtis/spec-driven-ui-component-development-6e3f43f52450?source=rss-799c7c7840a------2",
       "title": "Spec-Driven UI Component Development"
-    },
-    "https://medium.com/p/743bb9bd0b0e": {
-      "blog_name": "Angular Blog (Official)",
-      "first_seen": 1795848597,
-      "link": "https://blog.angular.dev/styling-mastery-and-declarative-form-submissions-743bb9bd0b0e?source=rss----447683c3d9a3---4",
-      "title": "Styling Mastery and Declarative Form Submissions"
     },
     "https://medium.com/p/7d69d0d07a69": {
       "blog_name": "Angular Blog (Official)",
@@ -11255,24 +11219,6 @@
       "first_seen": 1796206848,
       "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
       "title": "llm-glm 0.1"
-    },
-    "https://simonwillison.net/2026/Nov/27/datasette-charts/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795848597,
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "title": "datasette-charts 0.4a0"
-    },
-    "https://simonwillison.net/2026/Nov/27/datasette-mcp/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795848597,
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "title": "datasette-mcp 0.4"
-    },
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1795894813,
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
     },
     "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
