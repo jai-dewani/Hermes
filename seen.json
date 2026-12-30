@@ -4386,6 +4386,12 @@
       "link": "https://nodejs.org/en/blog/release/v26.9.0",
       "title": "Node.js 26.9.0 (Current)"
     },
+    "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
+      "blog_name": "Node.js Blog (Official)",
+      "first_seen": 1798673226,
+      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
+      "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
+    },
     "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1797218840,
@@ -7734,6 +7740,12 @@
       "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
       "title": "Why I joined OpenAI"
     },
+    "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+      "blog_name": "Brendan Gregg (Systems Perf)",
+      "first_seen": 1798673226,
+      "link": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "title": "Performance Prompts"
+    },
     "https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/": {
       "blog_name": "Andrew Lock (.NET)",
       "first_seen": 1797827627,
@@ -9558,6 +9570,12 @@
       "link": "https://heydonworks.com/article/the-details-element/",
       "title": "The details element"
     },
+    "https://heydonworks.com/article/the-dfn-element/": {
+      "blog_name": "Heydon Pickering (Inclusive Design)",
+      "first_seen": 1798673226,
+      "link": "https://heydonworks.com/article/the-dfn-element/",
+      "title": "The dfn element"
+    },
     "https://heydonworks.com/article/the-flexbox-holy-albatross-reincarnated/": {
       "blog_name": "Heydon Pickering (Inclusive Design)",
       "first_seen": 1797454329,
@@ -10104,6 +10122,12 @@
       "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones"
     },
+    "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1798673226,
+      "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx"
+    },
     "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2": {
       "blog_name": "The Pragmatic Engineer",
       "first_seen": 1797965633,
@@ -10193,12 +10217,6 @@
       "first_seen": 1796966964,
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
       "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?"
-    },
-    "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1796021545,
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
-      "title": "The Pulse: Anthropic kills the coding interview"
     },
     "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture": {
       "blog_name": "The Pragmatic Engineer",
@@ -11124,6 +11142,12 @@
       "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "title": "Quoting Amos Wenger"
     },
+    "https://simonwillison.net/2026/Dec/30/helen-toner/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798673226,
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Quoting Helen Toner"
+    },
     "https://simonwillison.net/2026/Dec/30/jarvis/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1798608399,
@@ -11273,24 +11297,6 @@
       "first_seen": 1796206848,
       "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
       "title": "llm-glm 0.1"
-    },
-    "https://simonwillison.net/2026/Nov/28/datasette-charts/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796021545,
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "title": "datasette-charts 0.5a0"
-    },
-    "https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796021545,
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison"
-    },
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796021545,
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "title": "sqlite-utils 4.2.2"
     },
     "https://simonwillison.net/2026/Nov/30/week-progress/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
