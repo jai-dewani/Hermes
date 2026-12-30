@@ -4386,12 +4386,6 @@
       "link": "https://nodejs.org/en/blog/release/v26.9.0",
       "title": "Node.js 26.9.0 (Current)"
     },
-    "/blog/release/v27.0.0-alpha.0.0.0?1793303549250": {
-      "blog_name": "Node.js Blog (Official)",
-      "first_seen": 1795982646,
-      "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0",
-      "title": "Node.js 27.0.0-alpha.0.0.0 (Alpha)"
-    },
     "/blog/release/v27.0.0-alpha.0.1.0?1794490570130": {
       "blog_name": "Node.js Blog (Official)",
       "first_seen": 1797218840,
@@ -9804,6 +9798,12 @@
       "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
       "title": "Replacing the old battery on rechargeable bike lights"
     },
+    "https://khalidabuhakmeh.com/posts/aspnetcore-environment/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798608399,
+      "link": "https://khalidabuhakmeh.com/posts/aspnetcore-environment/",
+      "title": "ASPNETCORE_ENVIRONMENT: What It Does and How to Set It"
+    },
     "https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796088142,
@@ -11094,6 +11094,12 @@
       "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
     },
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798608399,
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "title": "Datasette video advent calendar retrospective"
+    },
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796389840,
@@ -11111,6 +11117,18 @@
       "first_seen": 1796308881,
       "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "title": "Quoting Matthew Prince"
+    },
+    "https://simonwillison.net/2026/Dec/30/amos-wenger/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798608399,
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "title": "Quoting Amos Wenger"
+    },
+    "https://simonwillison.net/2026/Dec/30/jarvis/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798608399,
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "title": "Jarvis"
     },
     "https://simonwillison.net/2026/Dec/4/datasette-lite/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
