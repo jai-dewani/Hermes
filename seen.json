@@ -11154,6 +11154,18 @@
       "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "title": "Jarvis"
     },
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798782555,
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "title": "Grok 5 and River-1-Base"
+    },
+    "https://simonwillison.net/2026/Dec/31/unkernel/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798782555,
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "title": "unkernel"
+    },
     "https://simonwillison.net/2026/Dec/4/datasette-lite/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796452610,
@@ -11297,6 +11309,12 @@
       "first_seen": 1796206848,
       "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
       "title": "llm-glm 0.1"
+    },
+    "https://simonwillison.net/2027/Jan/1/ben-collins/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798782555,
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "title": "Quoting Ben Collins"
     },
     "https://tkdodo.eu/blog/2021-in-review": {
       "blog_name": "Dominik Dorfmeister (TkDodo)",
