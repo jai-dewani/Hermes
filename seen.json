@@ -6636,12 +6636,6 @@
       "link": "https://www.meziantou.net/convert-html-to-markdown-in-dotnet-with-meziantou-framework-htmltomarkdown.htm?utm_medium=social&utm_source=syndication",
       "title": "Converting HTML to Markdown"
     },
-    "f7a2c034-1491-48cd-bd75-aba7179d4aa4": {
-      "blog_name": "G\u00e9rald Barr\u00e9 (Meziantou)",
-      "first_seen": 1796206848,
-      "link": "https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_medium=social&utm_source=syndication",
-      "title": "Reading, converting, and resizing images"
-    },
     "http://brooker.co.za/blog/2012/01/10/drive-failure": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1797399621,
@@ -7649,12 +7643,6 @@
       "first_seen": 1797698391,
       "link": "http://brooker.co.za/blog/2026/11/18/workload-mix.html",
       "title": "Traffic mix matters"
-    },
-    "http://brooker.co.za/blog/2026/11/30/correctness": {
-      "blog_name": "Marc Brooker (AWS/Systems)",
-      "first_seen": 1796206848,
-      "link": "http://brooker.co.za/blog/2026/11/30/correctness.html",
-      "title": "A Correctness Approach for Modern Systems Software"
     },
     "http://brooker.co.za/blog/2026/12/08/incorrectness": {
       "blog_name": "Marc Brooker (AWS/Systems)",
@@ -8928,12 +8916,6 @@
       "link": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
       "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET"
     },
-    "https://devblogs.microsoft.com/dotnet/?p=61359": {
-      "blog_name": ".NET Blog (Microsoft)",
-      "first_seen": 1796206848,
-      "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
-      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry"
-    },
     "https://devblogs.microsoft.com/dotnet/?p=61381": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1796693409,
@@ -9900,12 +9882,6 @@
       "link": "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/",
       "title": "Directory.Build.props: Share Settings Across .NET Projects"
     },
-    "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/": {
-      "blog_name": "Khalid Abuhakmeh (.NET)",
-      "first_seen": 1796206848,
-      "link": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
-      "title": "EF Core Multiple Result Sets with Stored Procedures"
-    },
     "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796771721,
@@ -10163,12 +10139,6 @@
       "first_seen": 1797614946,
       "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
       "title": "Inference engineering for software engineers"
-    },
-    "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
-      "blog_name": "The Pragmatic Engineer",
-      "first_seen": 1796206848,
-      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-      "title": "Inside Ramp's AI Transformation"
     },
     "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude": {
       "blog_name": "The Pragmatic Engineer",
@@ -10722,42 +10692,6 @@
       "link": "https://shrutikapoor.substack.com/p/why-your-lcp-score-is-terrible-plus",
       "title": "Why Your LCP Score Is Terrible plus Is React Still Worth It?"
     },
-    "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live"
-    },
-    "https://simonwillison.net/2026/Dec/1/datasette-2/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "title": "datasette 1.0a46"
-    },
-    "https://simonwillison.net/2026/Dec/1/datasette/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "title": "datasette 1.0a45"
-    },
-    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "title": "Quoting Josh Dunsterville"
-    },
-    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)"
-    },
-    "https://simonwillison.net/2026/Dec/1/ty/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "title": "ty 1.0"
-    },
     "https://simonwillison.net/2026/Dec/10/claude-model-4/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
       "first_seen": 1796966964,
@@ -11297,18 +11231,6 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-    },
-    "https://simonwillison.net/2026/Nov/23/datasette/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Nov/23/datasette/",
-      "title": "datasette 1.0a44"
-    },
-    "https://simonwillison.net/2026/Nov/23/llm-glm/": {
-      "blog_name": "Simon Willison (AI/Web/SQLite)",
-      "first_seen": 1796206848,
-      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "title": "llm-glm 0.1"
     },
     "https://simonwillison.net/2027/Jan/1/ben-collins/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
