@@ -7644,6 +7644,12 @@
       "link": "http://brooker.co.za/blog/2026/11/18/workload-mix.html",
       "title": "Traffic mix matters"
     },
+    "http://brooker.co.za/blog/2026/11/30/correctness": {
+      "blog_name": "Marc Brooker (AWS/Systems)",
+      "first_seen": 1798866962,
+      "link": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+      "title": "Building Correct Systems Software"
+    },
     "http://brooker.co.za/blog/2026/12/08/incorrectness": {
       "blog_name": "Marc Brooker (AWS/Systems)",
       "first_seen": 1796811194,
@@ -8916,6 +8922,12 @@
       "link": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
       "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET"
     },
+    "https://devblogs.microsoft.com/dotnet/?p=61359": {
+      "blog_name": ".NET Blog (Microsoft)",
+      "first_seen": 1798866962,
+      "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry"
+    },
     "https://devblogs.microsoft.com/dotnet/?p=61381": {
       "blog_name": ".NET Blog (Microsoft)",
       "first_seen": 1796693409,
@@ -9882,11 +9894,23 @@
       "link": "https://khalidabuhakmeh.com/posts/directory-build-props-share-settings-across-dotnet-projects/",
       "title": "Directory.Build.props: Share Settings Across .NET Projects"
     },
+    "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798866962,
+      "link": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
+      "title": "EF Core Multiple Result Sets with Stored Procedures"
+    },
     "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
       "first_seen": 1796771721,
       "link": "https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/",
       "title": "Fix: Antiforgery Token Was Not Provided in ASP.NET Core"
+    },
+    "https://khalidabuhakmeh.com/posts/fix-cs0120-object-reference-required-non-static/": {
+      "blog_name": "Khalid Abuhakmeh (.NET)",
+      "first_seen": 1798866962,
+      "link": "https://khalidabuhakmeh.com/posts/fix-cs0120-object-reference-required-non-static/",
+      "title": "Fix CS0120: Object Reference Is Required for Non-Static Member"
     },
     "https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/": {
       "blog_name": "Khalid Abuhakmeh (.NET)",
@@ -10139,6 +10163,12 @@
       "first_seen": 1797614946,
       "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
       "title": "Inference engineering for software engineers"
+    },
+    "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
+      "blog_name": "The Pragmatic Engineer",
+      "first_seen": 1798866962,
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "title": "Inside Ramp's AI Transformation"
     },
     "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude": {
       "blog_name": "The Pragmatic Engineer",
@@ -11231,6 +11261,12 @@
       "first_seen": 1796870095,
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+    },
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms/": {
+      "blog_name": "Simon Willison (AI/Web/SQLite)",
+      "first_seen": 1798866962,
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "2026 in LLMs: The year of tools in a loop"
     },
     "https://simonwillison.net/2027/Jan/1/ben-collins/": {
       "blog_name": "Simon Willison (AI/Web/SQLite)",
